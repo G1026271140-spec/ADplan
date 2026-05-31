@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "design_part": "原创品牌 IP 形象设计参考",
+      "reference_brand": "canvas-design brief",
+      "planning_reference_value": "Add-on",
+      "judgment_label": "prompt_only",
+      "optimization_suggestion": "角色设定参考板：主形象、三视图、表情组、动作组、材质与延展提示。",
+      "prompt": "Original fictional brand mascot character design reference sheet, friendly modular companion, clear unique silhouette, hero pose, front side back turnarounds, six expression studies, four gesture variations, small material callouts for vinyl toy plush sticker and retail display adaptation, controlled 3-to-5 color palette, professional character bible layout, clean white studio background, premium commercial concept art, highly reproducible design, no scenery overload. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.",
+      "status": "prompt_only",
+      "image_filename": "",
+      "prompt_filename": "设计参考图_PROMPTS.txt",
+      "per_image_prompt_filename": "设计参考_原创品牌_Add-on_IP形象设计参考图_PROMPT.txt"
+    }
+  ]
+}

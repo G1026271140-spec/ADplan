@@ -1,0 +1,1 @@
+Use sibling ..\guizang-ppt-skill-main external skill to generate an HTML deck folder with index.html, then rerun this Add-on with --external-ppt-project <generated_deck_folder>. Brief: E:\智能体作业\adplan-auditor-agent\outputs\full_function_test_changzhi_20260531\ppt_report_ref\external_ppt_skill_handoff\PPT设计参考_BRIEF.md

@@ -1,0 +1,29 @@
+﻿[
+  {
+    "design_part": "1㎡择学实验室线下快闪主空间",
+    "reference_brand": "家居生活快闪与AI互动案例",
+    "planning_reference_value": 68,
+    "judgment_label": "高参考重合-需差异化处理",
+    "optimization_suggestion": "把普通家居快闪改成可视化决策实验室，突出选择题入口、AI取舍墙、证据链投影、纸质择学卡打印和社交打卡动线。",
+    "filename": "设计参考_家居生活快闪与AI互动案例_68_1㎡择学实验室主空间.jpg",
+    "prompt": "Create an original commercial event rendering for a small pop-up installation named conceptually '1 square meter choice lab' for an AI life-decision assistant campaign. Scene: a premium shopping mall atrium, compact 1m² modular booth expanded with transparent acrylic panels, luminous decision-tree wall, interactive AI kiosk, before/after choice comparison screens, card-printing station, and a social photo spot. Visual style: polished realistic event concept render, clean futuristic consulting-tech aesthetic, blue-white with small warm pink accents, no existing logos, no readable brand trademarks, no copied layouts. Include people naturally interacting, clear flow from 'question entrance' to 'AI recommendation' to 'printed decision card'. High-end marketing proposal render, 16:9."
+  },
+  {
+    "design_part": "AI软装试改交互效果图",
+    "reference_brand": "京东京致集生活美学馆/智慧家居快闪",
+    "planning_reference_value": 68,
+    "judgment_label": "高参考重合-需差异化处理",
+    "optimization_suggestion": "保留家居场景体验，但把核心从展示商品改成用户现场拍摄角落、AI生成极简改造方案、投影对比取舍理由。",
+    "filename": "设计参考_京东京致集生活美学馆_68_AI软装试改交互效果图.jpg",
+    "prompt": "Create an original offline activation rendering for an AI home styling interaction zone. A visitor photographs a small messy home corner mockup, then an AI interface projects three minimalist redesign options on a curved screen: calm reading nook, efficient desk corner, soft relaxation corner. Include side-by-side before/after panels, material swatches, a small printer outputting a 'decision card', and clear human-scale retail event details. Style: premium realistic pop-up store concept, clean architecture, warm natural materials mixed with subtle digital light, not a generic furniture showroom, no real brand logos, no copied campaign visuals, 16:9."
+  },
+  {
+    "design_part": "择学语录墙与结果卡打卡区",
+    "reference_brand": "AR/UGC线下快闪互动案例",
+    "planning_reference_value": 63,
+    "judgment_label": "可借鉴但需转化",
+    "optimization_suggestion": "把留言墙从普通情绪共鸣升级为可晒的个人决策结果卡，形成线下到社媒的UGC模板。",
+    "filename": "设计参考_ARUGC线下快闪互动案例_63_择学语录墙打卡区.jpg",
+    "prompt": "Create an original event rendering for a social sharing zone inside an AI decision assistant pop-up. The space has a large illuminated quote wall made of modular translucent cards, a digital screen showing anonymized choice journeys, a photo booth where users hold printed decision result cards, and subtle AR-style light overlays showing branching paths. Design language: refined, modern, urban, high-quality brand activation, blue-white base with restrained pink highlights, realistic visitors taking photos, no readable copyrighted slogans or logos, no copied characters, 16:9."
+  }
+]

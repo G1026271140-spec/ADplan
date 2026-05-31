@@ -1,0 +1,12 @@
+编号：2
+参考的策划案品牌：知乎×哥伦比亚刘抗晒
+查重分数：48
+设计的是哪一部分：线下快闪空间
+风险标签：Needs Optimization / 扩展时需规避模板化
+证据：https://www.adquan.com/article/290973
+
+中文PROMPT：
+生成一张原创广告策划设计参考图，主题为“去土改造试衣间”的线下快闪空间概念板。不要复制参考案例的 IP 角色、地铁灯箱、门店物料版式、颜色组合、logo 或 slogan。空间包含“旧印象回收站”、开放式试衣镜、穿搭证据墙、问题卡扫码区和改变前后搭配档案，商业提案级别，现代、克制、可执行。
+
+实际渲染英文PROMPT：
+Original advertising campaign design reference image for a menswear pop-up space called De-outdated Fitting Room. Do not copy any IP character, subway lightbox, store material layout, logos, slogans, or colors from existing cases. Design a differentiated space: entrance Old Impression Recycling Station, open fitting mirrors, styling evidence wall, question-card scan area, and before-after outfit files with real comments. Include floor-plan feeling and key visual atmosphere, metal racks, transparent evidence cards, warm white lightboxes, deep gray with fresh green accents, polished modern commercial pitch style, no readable text.

@@ -1,0 +1,167 @@
+{
+  "queries": [
+    {
+      "search_batch": "B01",
+      "module": "core_campaign_concept",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 以“置顶计划”为主线 把用户关于发际线、脱发、秃头焦虑的个人困扰转化为社交平台置顶议题 通过微博 小红书 campaign case",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B02",
+      "module": "core_campaign_concept",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 以“置顶计划”为主线 把用户关于发际线、脱发、秃头焦虑的个人困扰转化为社交平台置顶议题 通过微博 小红书 brand activation case",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B03",
+      "module": "insight_copy",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 前言以“满桌被听见、被看到、被关注”类诗性表达切入 歌词页使用“总是在意别人的评价、总是被隐性压力缠绕、别让别人的评论左右你”等情绪文案 尝试把脱发焦虑转化为自我接纳和行动号召 consumer insight campaign",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B04",
+      "module": "insight_copy",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 前言以“满桌被听见、被看到、被关注”类诗性表达切入 歌词页使用“总是在意别人的评价、总是被隐性压力缠绕、别让别人的评论左右你”等情绪文案 尝试把脱发焦虑转化为自我接纳和行动号召 strategy copy case",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B05",
+      "module": "activity_mechanism",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 四阶段：第一阶段“置顶那个重要的Ta”话题分享 第二阶段医生小程序 公众号科普与互动问答 第三阶段置顶广告人、网络互动、女生节活动、公益植发活动 user participation campaign",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B06",
+      "module": "activity_mechanism",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 四阶段：第一阶段“置顶那个重要的Ta”话题分享 第二阶段医生小程序 公众号科普与互动问答 第三阶段置顶广告人、网络互动、女生节活动、公益植发活动 challenge campaign",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B07",
+      "module": "brand_cooperation",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 拟与网易云音乐 音乐人合作发布《置顶》歌曲和MV 结合广告人、学生、小程序互动、公益植发等资源 形成内容传播与咨询转化组合 brand collaboration campaign",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B08",
+      "module": "brand_cooperation",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 拟与网易云音乐 音乐人合作发布《置顶》歌曲和MV 结合广告人、学生、小程序互动、公益植发等资源 形成内容传播与咨询转化组合 co-branding case",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B09",
+      "module": "visual_or_ip_design",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 整体PPT采用浅蓝+米黄手账网格风格 拟设计医生IP“董医生” 年轻化卡通医生形象 突出专业可信、亲和互动和毛发健康知识解读 campaign key visual",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B10",
+      "module": "visual_or_ip_design",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 整体PPT采用浅蓝+米黄手账网格风格 拟设计医生IP“董医生” 年轻化卡通医生形象 突出专业可信、亲和互动和毛发健康知识解读 IP marketing case",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B11",
+      "module": "ppt_style_or_layout",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 方案版式为学生手账 网格纸风格 浅蓝波浪边框、米黄色底纹、大字目录和阶段说明 视觉年轻清新但医疗专业感较弱 campaign proposal deck style",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B12",
+      "module": "ppt_style_or_layout",
+      "query": "植发 / 医疗美容 / 毛发健康 18-35岁有发际线、脱发、形象管理焦虑的年轻消费者 方案版式为学生手账 网格纸风格 浅蓝波浪边框、米黄色底纹、大字目录和阶段说明 视觉年轻清新但医疗专业感较弱 key visual layout case",
+      "exclude_terms": [
+        "碧莲盛",
+        "碧莲盛置顶计划",
+        "Biliansheng",
+        "BLS",
+        "植发医院"
+      ],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    }
+  ],
+  "same_company_exclusion_terms": [
+    "碧莲盛",
+    "碧莲盛置顶计划",
+    "Biliansheng",
+    "BLS",
+    "植发医院"
+  ]
+}

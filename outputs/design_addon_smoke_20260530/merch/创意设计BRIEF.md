@@ -1,0 +1,7 @@
+# Useful Collectible System
+
+Create an original merchandise-system reference board that treats every object as both useful and collectible. Show a coherent small family of products with clear scale, finish, production logic, and packaging relationship. Prioritize realistic objects suitable for sampling: tote bag, cup or bottle, badge or sticker set, desk object, and one hero collectible. Keep graphics generic and original so the board can guide later branded development. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.
+
+## Image Prompt
+
+Original fictional campaign merchandise collection design reference board, practical collectible system, hero collectible object, tote bag, reusable cup, desk accessory, badge and sticker set, compact packaging, realistic manufacturable materials including fabric soft-touch vinyl metal paper and frosted plastic, coherent original multicolor identity, clean product-family layout, scale relationships, material close-ups, premium industrial design presentation, neutral graphic placeholders only. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.

@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "design_part": "虚构夏季茶饮快闪创意设计",
+      "reference_brand": "canvas-design brief",
+      "planning_reference_value": "Add-on",
+      "judgment_label": "done",
+      "optimization_suggestion": "高质感营销 concept board：茶饮产品、快闪空间、互动路径与材质氛围并置呈现。",
+      "prompt": "Original premium marketing concept board for a fictional summer tea pop-up campaign. Visual philosophy: Chromatic Freshness. Translucent citrus tea materials, modular kiosk shapes, cool green and coral accents, layered product and space design, user interaction cues, museum-quality commercial design reference, clean grid, rich details, no real logo, no readable brand text, no trademarked character, no copied campaign layout, no watermark.",
+      "status": "done",
+      "image_filename": "设计参考_canvas-design_Add-on_创意设计BRIEF.jpg",
+      "prompt_filename": "设计参考图_PROMPTS.txt",
+      "per_image_prompt_filename": "设计参考_canvas-design_Add-on_创意设计BRIEF_PROMPT.txt"
+    }
+  ]
+}

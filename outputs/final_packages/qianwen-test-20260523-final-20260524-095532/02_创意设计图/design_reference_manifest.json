@@ -1,0 +1,47 @@
+{
+  "report_xlsx": "C:\\Users\\gaohy\\Desktop\\另一些东西\\adplan-auditor-agent\\outputs\\qianwen-test-20260523\\千问测试_策划参考值评估报告.xlsx",
+  "generated_at": "2026-05-23T15:56:42",
+  "threshold": 61,
+  "items": [
+    {
+      "source_sheet": "策划参考值评估",
+      "row_index": 13,
+      "design_part": "洞察文案",
+      "reference_brand": "千问测试",
+      "planning_reference_value": 72.0,
+      "judgment_label": "高可参考",
+      "reference_reason": "选择困难、决策疲劳、信息过载、比价焦虑、害怕选错等表达，与公开和本地案例中的 choice overload、情绪消费、降低决策成本高度接近。",
+      "optimization_suggestion": "保留用户痛点，但把洞察从“大家都选择困难”推进到“千问如何让选择过程可验证、可托付、少内耗”。",
+      "evidence": "",
+      "prompt": "生成一张原创广告策划设计参考图，主题是：洞察文案。\n背景：策划参考值评估发现该部分与参考案例/品牌“千问测试”存在高参考重合，策划参考值为 72。\n参考重合摘要：选择困难、决策疲劳、信息过载、比价焦虑、害怕选错等表达，与公开和本地案例中的 choice overload、情绪消费、降低决策成本高度接近。\n请不要复制参考案例，不要使用其品牌 logo、商标、角色、口号、配色组合、版式、空间动线或具体活动机制。\n请根据以下修订方向生成一个差异化设计参考：保留用户痛点，但把洞察从“大家都选择困难”推进到“千问如何让选择过程可验证、可托付、少内耗”。\n画面要求：像一张适合放入营销策划案的高质量 concept board / design reference board；包含清晰的主体设计、场景层次、用户互动方式、视觉符号和材质氛围；突出原创性和可执行性；构图干净，商业提案风格，细节丰富。\n禁止：现有品牌 logo、可读的受版权保护 slogan、知名 IP 角色、直接复刻已知活动画面。",
+      "status": "done",
+      "dst_url": "https://f-c-log.oss-ap-southeast-1.aliyuncs.com/tmp/recycle/1m/pic/upload/dst/feb9f585a7acf6fe64304c5a0495ec731977654.jpg",
+      "dst_url_raw": "https://f-c-log.oss-ap-southeast-1.aliyuncs.com/tmp/recycle/1m/pic/upload/dst/feb9f585a7acf6fe64304c5a0495ec731977654.jpg",
+      "image_filename": "设计参考_千问测试_72_洞察文案.jpg",
+      "generation_status": "done",
+      "download_status": "downloaded",
+      "prompt_filename": "设计参考_千问测试_72_洞察文案_PROMPT.txt",
+      "error": ""
+    },
+    {
+      "source_sheet": "策划参考值评估",
+      "row_index": 12,
+      "design_part": "整体创意",
+      "reference_brand": "千问测试",
+      "planning_reference_value": 65.0,
+      "judgment_label": "中等偏高可参考",
+      "reference_reason": "AI 生活决策陪伴、生活择学家、遇事不决找千问的方向成立，但与 AI 生活助手、AI 未来生活、内容平台消费决策闭环有明显可参考关系。",
+      "optimization_suggestion": "保留“择学家”资产，弱化泛 AI 助手表述，把千问独有的阿里生态数据、可信决策过程和生活场景模板写实。",
+      "evidence": "",
+      "prompt": "生成一张原创广告策划设计参考图，主题是：整体创意。\n背景：策划参考值评估发现该部分与参考案例/品牌“千问测试”存在高参考重合，策划参考值为 65。\n参考重合摘要：AI 生活决策陪伴、生活择学家、遇事不决找千问的方向成立，但与 AI 生活助手、AI 未来生活、内容平台消费决策闭环有明显可参考关系。\n请不要复制参考案例，不要使用其品牌 logo、商标、角色、口号、配色组合、版式、空间动线或具体活动机制。\n请根据以下修订方向生成一个差异化设计参考：保留“择学家”资产，弱化泛 AI 助手表述，把千问独有的阿里生态数据、可信决策过程和生活场景模板写实。\n画面要求：像一张适合放入营销策划案的高质量 concept board / design reference board；包含清晰的主体设计、场景层次、用户互动方式、视觉符号和材质氛围；突出原创性和可执行性；构图干净，商业提案风格，细节丰富。\n禁止：现有品牌 logo、可读的受版权保护 slogan、知名 IP 角色、直接复刻已知活动画面。",
+      "status": "done",
+      "dst_url": "https://f-c-log.oss-ap-southeast-1.aliyuncs.com/tmp/recycle/1m/pic/upload/dst/7d7577ea818687f82a16debfb2d656941840723.jpg",
+      "dst_url_raw": "https://f-c-log.oss-ap-southeast-1.aliyuncs.com/tmp/recycle/1m/pic/upload/dst/7d7577ea818687f82a16debfb2d656941840723.jpg",
+      "image_filename": "设计参考_千问测试_65_整体创意.jpg",
+      "generation_status": "done",
+      "download_status": "downloaded",
+      "prompt_filename": "设计参考_千问测试_65_整体创意_PROMPT.txt",
+      "error": ""
+    }
+  ]
+}

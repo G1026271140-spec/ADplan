@@ -1,0 +1,36 @@
+{
+  "description": "Resource log schema for AdPlan Auditor local MCP and public web evidence tracking inside the 可参考案例 sheet.",
+  "columns": [
+    "Search Batch",
+    "来源类型",
+    "检索阶段",
+    "检索词",
+    "案例名称/页面标题",
+    "品牌/组织",
+    "来源链接/本地ID",
+    "来源域名/本地库",
+    "可参考内容",
+    "对应用户方案模块",
+    "参考价值",
+    "是否纳入评分",
+    "排除原因",
+    "证据类型",
+    "备注"
+  ],
+  "source_type_values": [
+    "Local",
+    "Web"
+  ],
+  "search_stage_values": [
+    "Balanced Local Search",
+    "Balanced Web Search"
+  ],
+  "exclude_reason_values": [
+    "",
+    "排除 - 同品牌/同公司",
+    "排除 - 不相关",
+    "排除 - 弱证据",
+    "Candidate - not used"
+  ],
+  "default_ratio_target": "Local:Web = 1:1 when evidence quality allows"
+}

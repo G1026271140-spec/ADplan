@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": ["report_xlsx", "items"],
+  "properties": {
+    "report_xlsx": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "threshold": {"type": "number"},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["reference_brand", "planning_reference_value", "design_part", "prompt", "status"],
+        "properties": {
+          "reference_brand": {"type": "string"},
+          "planning_reference_value": {"type": ["number", "string"]},
+          "design_part": {"type": "string"},
+          "judgment_label": {"type": "string"},
+          "source_sheet": {"type": "string"},
+          "optimization_suggestion": {"type": "string"},
+          "prompt": {"type": "string"},
+          "dst_url": {"type": "string"},
+          "image_filename": {"type": "string"},
+          "prompt_filename": {"type": "string"},
+          "status": {"type": "string"},
+          "error": {"type": "string"}
+        }
+      }
+    }
+  }
+}

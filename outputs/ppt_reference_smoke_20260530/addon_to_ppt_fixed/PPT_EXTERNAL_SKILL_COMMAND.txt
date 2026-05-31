@@ -1,0 +1,1 @@
+Use external guizang PPT skill with the generated brief: E:\智能体作业\adplan-auditor-agent\outputs\ppt_reference_smoke_20260530\addon_to_ppt_fixed\addon_to_ppt_reference_ppt_project\README.md

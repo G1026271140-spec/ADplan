@@ -1,0 +1,42 @@
+﻿{
+    "sources":  [
+                    "design_creative",
+                    "design_ip",
+                    "design_kv",
+                    "design_merch",
+                    "design_retail"
+                ],
+    "items":  [
+                  "design_creative_creative_design_addon.xlsx",
+                  "design_creative_creative_design_addon_package.zip",
+                  "design_creative_design_reference_manifest.json",
+                  "design_creative_设计参考_canvas-design_Add-on_创意设计BRIEF.jpg",
+                  "design_creative_设计参考_canvas-design_Add-on_创意设计BRIEF_PROMPT.txt",
+                  "design_creative_设计参考图_PROMPTS.txt",
+                  "design_ip_creative_design_addon.xlsx",
+                  "design_ip_creative_design_addon_package.zip",
+                  "design_ip_design_reference_manifest.json",
+                  "design_ip_设计参考_原创品牌_Add-on_IP形象设计参考图.jpg",
+                  "design_ip_设计参考_原创品牌_Add-on_IP形象设计参考图_PROMPT.txt",
+                  "design_ip_设计参考图_PROMPTS.txt",
+                  "design_kv_creative_design_addon.xlsx",
+                  "design_kv_creative_design_addon_package.zip",
+                  "design_kv_design_reference_manifest.json",
+                  "design_kv_设计参考_原创品牌_Add-on_平面广告KV海报设计参考图.jpg",
+                  "design_kv_设计参考_原创品牌_Add-on_平面广告KV海报设计参考图_PROMPT.txt",
+                  "design_kv_设计参考图_PROMPTS.txt",
+                  "design_merch_creative_design_addon.xlsx",
+                  "design_merch_creative_design_addon_package.zip",
+                  "design_merch_design_reference_manifest.json",
+                  "design_merch_设计参考_原创品牌_Add-on_周边产品设计参考图.jpg",
+                  "design_merch_设计参考_原创品牌_Add-on_周边产品设计参考图_PROMPT.txt",
+                  "design_merch_设计参考图_PROMPTS.txt",
+                  "design_retail_creative_design_addon.xlsx",
+                  "design_retail_creative_design_addon_package.zip",
+                  "design_retail_design_reference_manifest.json",
+                  "design_retail_设计参考_原创品牌_Add-on_终端店面快闪展陈设计参考图.jpg",
+                  "design_retail_设计参考_原创品牌_Add-on_终端店面快闪展陈设计参考图_PROMPT.txt",
+                  "design_retail_设计参考图_PROMPTS.txt",
+                  "设计参考图_PROMPTS.txt"
+              ]
+}

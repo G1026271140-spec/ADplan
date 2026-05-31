@@ -1,0 +1,33 @@
+{
+  "queries": [
+    {
+      "search_batch": "B01",
+      "module": "activity_mechanism",
+      "query": "Show Case 海澜之 家知乎原生广告案例 user participation campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B02",
+      "module": "activity_mechanism",
+      "query": "Show Case 海澜之 家知乎原生广告案例 challenge campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B03",
+      "module": "media_schedule",
+      "query": "Show Case 海澜之 家知乎原生广告案例 media plan campaign case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B04",
+      "module": "media_schedule",
+      "query": "Show Case 海澜之 家知乎原生广告案例 KOL campaign media schedule",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    }
+  ],
+  "same_company_exclusion_terms": []
+}

@@ -1,0 +1,89 @@
+{
+  "queries": [
+    {
+      "search_batch": "B01",
+      "module": "core_campaign_concept",
+      "query": "CASE 戴森空⽓气净化器器 #净级之路路# 活动效果： campaign case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B02",
+      "module": "core_campaign_concept",
+      "query": "CASE 戴森空⽓气净化器器 #净级之路路# 活动效果： brand activation case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B03",
+      "module": "activity_mechanism",
+      "query": "CASE 戴森空⽓气净化器器 #净级之路路# 活动效果： user participation campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B04",
+      "module": "activity_mechanism",
+      "query": "CASE 戴森空⽓气净化器器 #净级之路路# 活动效果： challenge campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B05",
+      "module": "brand_cooperation",
+      "query": "CASE 别克新昂科拉 #优势夏练营# 活动机制： brand collaboration campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B06",
+      "module": "brand_cooperation",
+      "query": "CASE 别克新昂科拉 #优势夏练营# 活动机制： co-branding case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B07",
+      "module": "visual_or_ip_design",
+      "query": "整合站内优质硬⼴广软⼴广资源 增加品牌曝光 多⼊入⼝口引导⽤用户参与互动 Keep campaign key visual",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B08",
+      "module": "visual_or_ip_design",
+      "query": "整合站内优质硬⼴广软⼴广资源 增加品牌曝光 多⼊入⼝口引导⽤用户参与互动 Keep IP marketing case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B09",
+      "module": "offline_activation_or_store_design",
+      "query": "CASE PUMA 24HOURS App pop-up store activation",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B10",
+      "module": "offline_activation_or_store_design",
+      "query": "CASE PUMA 24HOURS App offline activation case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B11",
+      "module": "media_schedule",
+      "query": "CASE Apple Music App media plan campaign case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B12",
+      "module": "media_schedule",
+      "query": "CASE Apple Music App KOL campaign media schedule",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    }
+  ],
+  "same_company_exclusion_terms": []
+}

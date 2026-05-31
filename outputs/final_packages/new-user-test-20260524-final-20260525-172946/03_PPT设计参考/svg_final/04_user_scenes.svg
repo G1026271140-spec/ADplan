@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect x="0" y="0" width="1280" height="720" fill="#0E1422" />
+  <text x="58" y="74" fill="#42D6B5" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700">USER AND SCENE FIT</text>
+  <text x="58" y="124" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="700">用户切入：把“怕选错”转成可体验的流程</text>
+  <path fill="#F7F8FA" d="M86,186 H338 A24,24 0 0 1 362,210 V572 A24,24 0 0 1 338,596 H86 A24,24 0 0 1 62,572 V210 A24,24 0 0 1 86,186 Z" />
+  <circle cx="134" cy="262" r="42" fill="#42D6B5" />
+  <text x="110" y="274" fill="#0E1422" font-family="Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="700">18+</text>
+  <text x="90" y="340" fill="#101828" font-family="Microsoft YaHei, Arial, sans-serif" font-size="26" font-weight="700">城市青年用户</text>
+  <text x="90" y="382" fill="#344054" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17">18-35岁，内容平台重度使用，</text>
+  <text x="90" y="410" fill="#344054" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17">在购物、装修、出行、社交中</text>
+  <text x="90" y="438" fill="#344054" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17">反复经历攻略过载和选择内耗。</text>
+  <path fill="#0E1422" d="M102,500 H290 A12,12 0 0 1 302,512 V530 A12,12 0 0 1 290,542 H102 A12,12 0 0 1 90,530 V512 A12,12 0 0 1 102,500 Z" />
+  <text x="116" y="527" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">目标不是替他做主</text>
+  <text x="111" y="566" fill="#344054" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">而是让取舍过程变清楚</text>
+  <path fill="#172033" stroke="#2B3650" stroke-width="2" d="M438,196 H1142 A18,18 0 0 1 1160,214 V268 A18,18 0 0 1 1142,286 H438 A18,18 0 0 1 420,268 V214 A18,18 0 0 1 438,196 Z" />
+  <circle cx="462" cy="241" r="18" fill="#42D6B5" />
+  <text x="456" y="248" fill="#0E1422" font-family="Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700">1</text>
+  <text x="500" y="236" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="700">输入真实约束</text>
+  <text x="500" y="264" fill="#9CA8BA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">预算、空间、风格、通勤、使用频率、偏好边界</text>
+  <path fill="#172033" stroke="#2B3650" stroke-width="2" d="M438,318 H1142 A18,18 0 0 1 1160,336 V390 A18,18 0 0 1 1142,408 H438 A18,18 0 0 1 420,390 V336 A18,18 0 0 1 438,318 Z" />
+  <circle cx="462" cy="363" r="18" fill="#FFB85C" />
+  <text x="456" y="370" fill="#101828" font-family="Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700">2</text>
+  <text x="500" y="358" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="700">比较并解释方案</text>
+  <text x="500" y="386" fill="#9CA8BA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">把“哪个好”拆成理由、代价、适配人群和放弃项</text>
+  <path fill="#172033" stroke="#2B3650" stroke-width="2" d="M438,440 H1142 A18,18 0 0 1 1160,458 V512 A18,18 0 0 1 1142,530 H438 A18,18 0 0 1 420,512 V458 A18,18 0 0 1 438,440 Z" />
+  <circle cx="462" cy="485" r="18" fill="#6C8CFF" />
+  <text x="456" y="492" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700">3</text>
+  <text x="500" y="480" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="700">输出可分享结果卡</text>
+  <text x="500" y="508" fill="#9CA8BA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">形成“我的选择理由”，自然进入线下打卡和社媒传播</text>
+  <path d="M790 286 L790 318" stroke="#42D6B5" stroke-width="3" stroke-linecap="round" />
+  <path d="M790 408 L790 440" stroke="#42D6B5" stroke-width="3" stroke-linecap="round" />
+  <path fill="#111A2B" stroke="#42D6B5" stroke-width="2" d="M435,584 H1145 A15,15 0 0 1 1160,599 V621 A15,15 0 0 1 1145,636 H435 A15,15 0 0 1 420,621 V599 A15,15 0 0 1 435,584 Z" />
+  <text x="448" y="617" fill="#C8D1E0" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17">对应线下活动：1㎡择学实验室、AI软装试改、择学语录墙，都应围绕这三步设计。</text>
+  <text x="1180" y="650" fill="#2B3650" font-family="Microsoft YaHei, Arial, sans-serif" font-size="50" font-weight="700">04</text>
+</svg>

@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "source_file": "source_meituan_afternoon_tea.pptx",
+    "file_type": "pptx",
+    "file_hash": "df5460017b172d33",
+    "proposal_title": "Infer from extracted modules or first slides/pages.",
+    "brand_or_project_name": "Infer from extracted modules or filename.",
+    "company_or_owner": "Infer before searching; use as same-company exclusion."
+  },
+  "exclusion_terms": [],
+  "extracted_modules": {
+    "core_campaign_concept": {
+      "value": "奇葩说中的奇葩品牌 SLOGAN 是一大亮点",
+      "evidence_locations": [
+        "slide 7"
+      ]
+    },
+    "campaign_objective": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "target_audience": {
+      "value": "1-2 线城市白领是下午茶的主力消费人群 放松 补充 偷闲 聊天 目的 关注 八卦 娱乐 明星 话题",
+      "evidence_locations": [
+        "slide 5"
+      ]
+    },
+    "strategic_insight": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "activity_mechanism": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "campaign_stages": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "brand_cooperation": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "visual_or_ip_design": {
+      "value": "视觉风格参考",
+      "evidence_locations": [
+        "slide 12"
+      ]
+    },
+    "short_video_or_social_content": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "offline_activation_or_store_design": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "peripheral_product_design": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "media_schedule": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "budget_structure": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    }
+  },
+  "high_signal_blocks": [
+    {
+      "location": "slide 7",
+      "text": "奇葩说中的奇葩品牌 SLOGAN 是一大亮点",
+      "score": 3,
+      "image_count": 2
+    },
+    {
+      "location": "slide 12",
+      "text": "视觉风格参考",
+      "score": 3,
+      "image_count": 1
+    },
+    {
+      "location": "slide 16",
+      "text": "颜如晶 天若有情天亦老，葡式蛋挞配汉堡 没有小吃的下午茶是 不完美的！ 如果下午茶吃小吃算人生赢家，你们看我的身材就知道我是人生赢家。 如果我是一道小吃， 就不要主动请别人吃，把自己炒的特别香，让别人觉得你很香的时候，主动来吃你，如果你够香够吸引人，别人会主动来吃你，还有因为你很香，所以他要珍惜你 。",
+      "score": 1,
+      "image_count": 1
+    },
+    {
+      "location": "slide 17",
+      "text": "肖骁 我都娘成这样了还不想 AA 制，你个大老爷们儿还想 AA 制 ！和我 AA 买水果去吧 如果给我大城市的一张床，我有信心在这张床上，奋斗出一套房 ！如果下午茶给我一篮水果，我有信心在这篮水果里，奋斗出一片果树林。 你是我的小呀小苹果 下午茶怎么吃你都不嫌多！",
+      "score": 1,
+      "image_count": 1
+    }
+  ],
+  "omitted_low_signal_sections": [],
+  "stats": {
+    "raw_blocks": 18,
+    "high_signal_blocks": 4
+  }
+}

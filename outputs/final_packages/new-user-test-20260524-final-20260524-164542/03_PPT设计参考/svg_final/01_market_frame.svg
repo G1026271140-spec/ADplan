@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect x="0" y="0" width="1280" height="720" fill="#0E1422" />
+  <path fill="#111A2B" stroke="#2B3650" stroke-width="2" d="M74,44 H1206 A26,26 0 0 1 1232,70 V650 A26,26 0 0 1 1206,676 H74 A26,26 0 0 1 48,650 V70 A26,26 0 0 1 74,44 Z" />
+  <text x="84" y="96" fill="#42D6B5" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700">MARKET ANALYSIS RESTYLE</text>
+  <text x="84" y="175" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="52" font-weight="700">从信息过载</text>
+  <text x="84" y="236" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="52" font-weight="700">到生活决策托管</text>
+  <text x="86" y="292" fill="#C8D1E0" font-family="Microsoft YaHei, Arial, sans-serif" font-size="23">千问「生活择学家」市场分析章节改版方向</text>
+  <text x="86" y="329" fill="#9CA8BA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17">把原有拼贴式情绪表达，收束为客户评审更容易接受的判断框架。</text>
+  <path fill="#172033" stroke="#2B3650" stroke-width="2" d="M100,404 H332 A18,18 0 0 1 350,422 V498 A18,18 0 0 1 332,516 H100 A18,18 0 0 1 82,498 V422 A18,18 0 0 1 100,404 Z" />
+  <circle cx="118" cy="440" r="10" fill="#42D6B5" />
+  <text x="142" y="447" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700">信息过载</text>
+  <text x="110" y="484" fill="#9CA8BA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">攻略、测评、价格、社媒内容</text>
+  <text x="110" y="508" fill="#9CA8BA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">同时进入用户视野</text>
+  <path d="M360 460 L430 460" stroke="#42D6B5" stroke-width="4" stroke-linecap="round" />
+  <path d="M430 460 L414 448 M430 460 L414 472" stroke="#42D6B5" stroke-width="4" stroke-linecap="round" />
+  <path fill="#172033" stroke="#42D6B5" stroke-width="2" d="M472,382 H738 A22,22 0 0 1 760,404 V516 A22,22 0 0 1 738,538 H472 A22,22 0 0 1 450,516 V404 A22,22 0 0 1 472,382 Z" />
+  <circle cx="495" cy="431" r="13" fill="#FFB85C" />
+  <text x="520" y="439" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="25" font-weight="700">选择成本上升</text>
+  <text x="492" y="481" fill="#C8D1E0" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17">用户不是不会选，</text>
+  <text x="492" y="510" fill="#C8D1E0" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17">而是缺少可信的取舍依据。</text>
+  <path d="M776 460 L846 460" stroke="#42D6B5" stroke-width="4" stroke-linecap="round" />
+  <path d="M846 460 L830 448 M846 460 L830 472" stroke="#42D6B5" stroke-width="4" stroke-linecap="round" />
+  <path fill="#172033" stroke="#2B3650" stroke-width="2" d="M884,404 H1148 A18,18 0 0 1 1166,422 V498 A18,18 0 0 1 1148,516 H884 A18,18 0 0 1 866,498 V422 A18,18 0 0 1 884,404 Z" />
+  <circle cx="904" cy="440" r="10" fill="#6C8CFF" />
+  <text x="928" y="447" fill="#F5F7FA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="700">AI决策托管</text>
+  <text x="894" y="484" fill="#9CA8BA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">输入偏好、比较方案、</text>
+  <text x="894" y="508" fill="#9CA8BA" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">给出可解释推荐</text>
+  <path fill="#0E1422" stroke="#2B3650" stroke-width="2" d="M96,586 H532 A12,12 0 0 1 544,598 V618 A12,12 0 0 1 532,630 H96 A12,12 0 0 1 84,618 V598 A12,12 0 0 1 96,586 Z" />
+  <text x="108" y="614" fill="#C8D1E0" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16">本章建议主线：外部信号 → 战略机会 → 用户场景 → 活动触点</text>
+  <text x="1050" y="626" fill="#2B3650" font-family="Microsoft YaHei, Arial, sans-serif" font-size="72" font-weight="700">01</text>
+</svg>

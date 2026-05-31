@@ -1,0 +1,7 @@
+interface:
+  display_name: "AdPlan Auditor"
+  short_description: "Show startup guidance, then evaluate campaign planning reference value with balanced local/web evidence and compact Excel reports; optional design branches run only when requested."
+  default_prompt: "Use $adplan-auditor. If no proposal is uploaded yet, first explain the project purpose, supported file formats, and required proposal content framework. If a proposal is uploaded, evaluate planning reference value using a balanced 1:1 ratio between local_cases MCP search and public web search, exclude same-company cases from scoring, log all local hits and web URLs, and produce a three-sheet Excel-style report. After the report, ask whether to continue with creative design reference images or PPT design reference via PPTmaster. Any PPT/PPTX generation, editing, example, demo, report-to-PPT conversion, or image-to-PPT assembly must use the external PPTmaster workflow."
+
+policy:
+  allow_implicit_invocation: true

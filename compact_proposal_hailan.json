@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "source_file": "海澜之家知乎原生广告案例-精简版.pptx",
+    "file_type": "pptx",
+    "file_hash": "577244ed17c0cb5e",
+    "proposal_title": "Infer from extracted modules or first slides/pages.",
+    "brand_or_project_name": "Infer from extracted modules or filename.",
+    "company_or_owner": "Infer before searching; use as same-company exclusion."
+  },
+  "exclusion_terms": [],
+  "extracted_modules": {
+    "core_campaign_concept": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "campaign_objective": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "target_audience": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "strategic_insight": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "activity_mechanism": {
+      "value": "Show Case 海澜之 家知乎原生广告案例 URL ： https:// promotion.zhihu.com/p/19701093 曝光 点击 评论 分享 点赞 6,496,557 345,184 1,048 926 3,073 表现出色的互动数据， 超过此前所有 原生广告的投放效果，传播效果大大超过 预期",
+      "evidence_locations": [
+        "slide 3"
+      ]
+    },
+    "campaign_stages": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "brand_cooperation": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "visual_or_ip_design": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "short_video_or_social_content": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "offline_activation_or_store_design": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "peripheral_product_design": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    },
+    "media_schedule": {
+      "value": "Show Case 海澜之 家知乎原生广告案例 URL ： https:// promotion.zhihu.com/p/19701093 曝光 点击 评论 分享 点赞 6,496,557 345,184 1,048 926 3,073 表现出色的互动数据， 超过此前所有 原生广告的投放效果，传播效果大大超过 预期",
+      "evidence_locations": [
+        "slide 3"
+      ]
+    },
+    "budget_structure": {
+      "value": "Not clearly provided.",
+      "evidence_locations": []
+    }
+  },
+  "high_signal_blocks": [
+    {
+      "location": "slide 3",
+      "text": "Show Case 海澜之 家知乎原生广告案例 URL ： https:// promotion.zhihu.com/p/19701093 曝光 点击 评论 分享 点赞 6,496,557 345,184 1,048 926 3,073 表现出色的互动数据， 超过此前所有 原生广告的投放效果，传播效果大大超过 预期",
+      "score": 1,
+      "image_count": 11
+    }
+  ],
+  "omitted_low_signal_sections": [],
+  "stats": {
+    "raw_blocks": 4,
+    "high_signal_blocks": 1
+  }
+}

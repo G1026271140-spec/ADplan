@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "design_part": "原创周边产品系列设计参考",
+      "reference_brand": "canvas-design brief",
+      "planning_reference_value": "Add-on",
+      "judgment_label": "done",
+      "optimization_suggestion": "周边产品系列参考板：主周边、实用物料、桌面小物、贴纸徽章、包装与材质细节。",
+      "prompt": "Original fictional campaign merchandise collection design reference board, practical collectible system, hero collectible object, tote bag, reusable cup, desk accessory, badge and sticker set, compact packaging, realistic manufacturable materials including fabric soft-touch vinyl metal paper and frosted plastic, coherent original multicolor identity, clean product-family layout, scale relationships, material close-ups, premium industrial design presentation, neutral graphic placeholders only. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.",
+      "status": "done",
+      "image_filename": "设计参考_原创品牌_Add-on_周边产品设计参考图.jpg",
+      "prompt_filename": "设计参考图_PROMPTS.txt",
+      "per_image_prompt_filename": "设计参考_原创品牌_Add-on_周边产品设计参考图_PROMPT.txt"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "addon": "short_video_script_design",
+  "sheet_name": "短视频脚本设计",
+  "proposal": {
+    "name": "用户策划案名称",
+    "owner": "用户品牌/公司",
+    "industry": "行业"
+  },
+  "scope": {
+    "search_query": "短视频脚本 分镜 口播 CTA",
+    "sources": [
+      {
+        "source_type": "Content / Short Video Research",
+        "search_stage": "专项分析",
+        "search_query": "短视频脚本 分镜 口播 CTA",
+        "case_title": "短视频脚本示例",
+        "brand_or_org": "Example Research",
+        "source_url_or_id": "https://example.com/short-video-script",
+        "reference_content": "短视频主题、分镜、口播和 CTA 示例",
+        "reference_value": "专项参考，不直接改变主评分",
+        "include_in_scoring": false,
+        "exclusion_reason": "专项分析默认不纳入主评分",
+        "evidence_type": "内容案例 / 脚本模板 / 平台观察",
+        "notes": "模板示例"
+      }
+    ]
+  },
+  "items": [
+    {
+      "video_no": "V1",
+      "theme": "痛点开场 + 解决方案演示",
+      "target_audience": "高意向但仍在比较方案的用户",
+      "duration": "30s",
+      "shot": "0-3s 开场钩子；4-18s 场景演示；19-27s 利益点证明；28-30s CTA",
+      "visual": "真实使用场景、前后对比、关键界面或产品特写",
+      "voiceover": "你是不是也遇到过这个问题？用一个简单方法，把决策成本降下来。",
+      "emotional_rhythm": "先共鸣，再给答案，最后制造行动理由",
+      "benefit": "降低试错成本、提高效率、结果可验证",
+      "cta": "评论区领取清单 / 点击了解活动详情",
+      "production_notes": "开场 3 秒必须出现痛点和结果提示，字幕保持短句。",
+      "evidence_confidence": "medium",
+      "source_url": "https://example.com/short-video-script",
+      "include_in_scoring": false
+    }
+  ],
+  "sources": [
+    {
+      "source_type": "Content / Short Video Research",
+      "search_stage": "专项分析",
+      "search_query": "短视频脚本 分镜 口播 CTA",
+      "case_title": "短视频脚本示例",
+      "brand_or_org": "Example Research",
+      "source_url_or_id": "https://example.com/short-video-script",
+      "reference_content": "短视频主题、分镜、口播和 CTA 示例",
+      "reference_value": "专项参考，不直接改变主评分",
+      "include_in_scoring": false,
+      "exclusion_reason": "专项分析默认不纳入主评分",
+      "evidence_type": "内容案例 / 脚本模板 / 平台观察",
+      "notes": "模板示例"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Friendly Modular Companion
+
+Create an original brand-character reference sheet, not a finished trademark asset. The character must have a clear silhouette, a simple emotional role, and a modular construction that can extend into poses, expressions, stickers, packaging accents, and small spatial installations. Show the logic of the character through a restrained concept sheet: hero pose, front/side/back turnarounds, expression variations, gesture studies, and a few material notes. Keep the anatomy and accessories easy to reproduce across media. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.
+
+## Image Prompt
+
+Original fictional brand mascot character design reference sheet, friendly modular companion, clear unique silhouette, hero pose, front side back turnarounds, six expression studies, four gesture variations, small material callouts for vinyl toy plush sticker and retail display adaptation, controlled 3-to-5 color palette, professional character bible layout, clean white studio background, premium commercial concept art, highly reproducible design, no scenery overload. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.

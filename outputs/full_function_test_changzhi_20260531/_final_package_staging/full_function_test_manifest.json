@@ -1,0 +1,11 @@
+{
+  "project": "长治文旅策划完整功能测试",
+  "source_pdf": "C:\\Users\\Administrator\\Desktop\\F18-02-006-0003（1）(1).pdf",
+  "report": "E:\\智能体作业\\adplan-auditor-agent\\outputs\\full_function_test_changzhi_20260531\\长治文旅策划_完整功能测试报告.xlsx",
+  "flow": "C 自定义流程：固定流程 + 全部可执行ADD-ON",
+  "notes": [
+    "local_cases MCP resources were not exposed in this session; local source balance uses the sibling 策划案数据库 files.",
+    "Public web sources are logged as public case/library/platform entrances for evidence tracing.",
+    "Same-brand/same-company Changzhi cases were not used for scoring."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-05-30T22:38:03",
+  "addon": "IP形象设计参考图",
+  "profile_id": "ip_character_design_reference",
+  "workflow": [
+    "canvas-design visual philosophy / brief",
+    "image-generation-sh-imgref-gpt-image-2 generation",
+    "download image asset",
+    "write 创意设计BRIEF汇总 workbook sheet",
+    "preview with report + design_images modules"
+  ],
+  "workbook": "E:\\智能体作业\\adplan-auditor-agent\\outputs\\design_addon_smoke_20260530\\ip_regression\\creative_design_addon.xlsx",
+  "items": [
+    {
+      "design_topic": "原创品牌 IP 形象设计参考",
+      "addon_mode": "IP形象设计参考图 / 创意设计 Add-on 参数化模式",
+      "philosophy_name": "Friendly Modular Companion",
+      "canvas_brief": "Create an original brand-character reference sheet, not a finished trademark asset. The character must have a clear silhouette, a simple emotional role, and a modular construction that can extend into poses, expressions, stickers, packaging accents, and small spatial installations. Show the logic of the character through a restrained concept sheet: hero pose, front/side/back turnarounds, expression variations, gesture studies, and a few material notes. Keep the anatomy and accessories easy to reproduce across media. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.",
+      "visual_direction": "角色设定参考板：主形象、三视图、表情组、动作组、材质与延展提示。",
+      "color_material": "使用可控的 3-5 色原创配色；材质适配平面印刷、软胶摆件、毛绒与空间装置。",
+      "composition": "角色主姿态作为视觉中心，周边排列三视图、表情、动作与局部材质放大。",
+      "text_rule": "只允许极少量中性微标签；不生成真实品牌名、口号或大段可读文字。",
+      "do_not_copy": "不得模仿现有品牌吉祥物、动漫角色、游戏角色、潮玩轮廓、标志性服装或受保护配色。",
+      "image_prompt": "Original fictional brand mascot character design reference sheet, friendly modular companion, clear unique silhouette, hero pose, front side back turnarounds, six expression studies, four gesture variations, small material callouts for vinyl toy plush sticker and retail display adaptation, controlled 3-to-5 color palette, professional character bible layout, clean white studio background, premium commercial concept art, highly reproducible design, no scenery overload. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.",
+      "generation_status": "prompt_only",
+      "image_filename": "",
+      "dst_url": "",
+      "notes": "Dry run: image generation not executed."
+    }
+  ]
+}

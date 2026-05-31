@@ -1,0 +1,145 @@
+{
+  "queries": [
+    {
+      "search_batch": "B01",
+      "module": "core_campaign_concept",
+      "query": "预热期 选择 不必是一场内耗 98w campaign case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B02",
+      "module": "core_campaign_concept",
+      "query": "预热期 选择 不必是一场内耗 98w brand activation case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B03",
+      "module": "insight_copy",
+      "query": "活动时间：10.1-10.10 活动媒介：小宇宙 活动目的 以「趣味引入 consumer insight campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B04",
+      "module": "insight_copy",
+      "query": "活动时间：10.1-10.10 活动媒介：小宇宙 活动目的 以「趣味引入 strategy copy case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B05",
+      "module": "activity_mechanism",
+      "query": "爆发期 今天 把纠结交给千问 购物“择”学 user participation campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B06",
+      "module": "activity_mechanism",
+      "query": "爆发期 今天 把纠结交给千问 购物“择”学 challenge campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B07",
+      "module": "brand_cooperation",
+      "query": "预热期 选择 不必是一场内耗 98w brand collaboration campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B08",
+      "module": "brand_cooperation",
+      "query": "预热期 选择 不必是一场内耗 98w co-branding case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B09",
+      "module": "visual_or_ip_design",
+      "query": "预热期 选择 不必是一场内耗 98w campaign key visual",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B10",
+      "module": "visual_or_ip_design",
+      "query": "预热期 选择 不必是一场内耗 98w IP marketing case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B11",
+      "module": "ppt_style_or_layout",
+      "query": "延续期 人人都是“择”学家 择学家 线下快闪 campaign proposal deck style",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B12",
+      "module": "ppt_style_or_layout",
+      "query": "延续期 人人都是“择”学家 择学家 线下快闪 key visual layout case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B13",
+      "module": "short_video_or_social_content",
+      "query": "爆发期 今天 把纠结交给千问 购物“择”学 short video campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B14",
+      "module": "short_video_or_social_content",
+      "query": "爆发期 今天 把纠结交给千问 购物“择”学 social media campaign",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B15",
+      "module": "offline_activation_or_store_design",
+      "query": "预热期 选择 不必是一场内耗 98w pop-up store activation",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B16",
+      "module": "offline_activation_or_store_design",
+      "query": "预热期 选择 不必是一场内耗 98w offline activation case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B17",
+      "module": "media_schedule",
+      "query": "爆发期 今天 把纠结交给千问 购物“择”学 media plan campaign case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B18",
+      "module": "media_schedule",
+      "query": "爆发期 今天 把纠结交给千问 购物“择”学 KOL campaign media schedule",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B19",
+      "module": "budget_structure",
+      "query": "预热期 选择 不必是一场内耗 98w campaign budget allocation",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    },
+    {
+      "search_batch": "B20",
+      "module": "budget_structure",
+      "query": "预热期 选择 不必是一场内耗 98w KOL budget case",
+      "exclude_terms": [],
+      "note": "Filter out same-company results after retrieval; use other-brand cases only."
+    }
+  ],
+  "same_company_exclusion_terms": []
+}

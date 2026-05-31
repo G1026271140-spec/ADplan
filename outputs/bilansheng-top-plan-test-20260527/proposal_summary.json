@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "source_file": "C:\\Users\\Administrator\\Desktop\\碧莲盛-置顶计划.pdf",
+    "file_type": "pdf_image_scanned",
+    "proposal_title": "碧莲盛置顶计划",
+    "brand_or_project_name": "碧莲盛",
+    "company_or_owner": "碧莲盛",
+    "industry": "植发 / 医疗美容 / 毛发健康",
+    "target_market": "18-35岁有发际线、脱发、形象管理焦虑的年轻消费者"
+  },
+  "exclusion_terms": ["碧莲盛", "Biliansheng", "BLS", "植发医院"],
+  "extracted_modules": {
+    "core_campaign_concept": {
+      "value": "以“置顶计划”为主线，把用户关于发际线、脱发、秃头焦虑的个人困扰转化为社交平台置顶议题，通过微博/小红书/抖音/B站/知乎等平台曝光，让用户“置顶”对发际线的关注，也让碧莲盛专业植发服务获得心智置顶。",
+      "evidence_locations": ["page 1", "page 11", "page 30"]
+    },
+    "campaign_objective": {
+      "value": "提升年轻群体对植发和发际线改善的关注度，强化碧莲盛专业形象，引导用户从内容互动走向咨询转化；通过置顶话题、医生IP科普、用户UGC和公益活动放大品牌声量。",
+      "evidence_locations": ["page 11", "page 12", "page 14", "page 26"]
+    },
+    "target_audience": {
+      "value": "18-30岁学生党和职场新人、30-45岁中年群体；共同特征是对颜值、拍照、职场形象、社交评价敏感，存在发际线后移、脱发、头发稀疏等形象焦虑。",
+      "evidence_locations": ["page 9", "page 28", "page 29"]
+    },
+    "strategic_insight": {
+      "value": "脱发/发际线问题带来外貌焦虑和社交压力，但用户担心植发效果、价格、安全性与恢复周期。方案用“置顶”把隐性困扰公共化，用同龄人分享和医生科普降低决策顾虑。",
+      "evidence_locations": ["page 2", "page 9", "page 28"]
+    },
+    "insight_copy": {
+      "value": "前言以“满桌被听见、被看到、被关注”类诗性表达切入，歌词页使用“总是在意别人的评价、总是被隐性压力缠绕、别让别人的评论左右你”等情绪文案，尝试把脱发焦虑转化为自我接纳和行动号召。",
+      "evidence_locations": ["page 2", "page 18"]
+    },
+    "activity_mechanism": {
+      "value": "四阶段：第一阶段“置顶那个重要的Ta”话题分享；第二阶段医生小程序/公众号科普与互动问答；第三阶段置顶广告人、网络互动、女生节活动、公益植发活动；第四阶段平台媒介投放和预算。",
+      "evidence_locations": ["page 12", "page 14", "page 15", "page 17", "page 19", "page 20", "page 26", "page 27"]
+    },
+    "campaign_stages": {
+      "value": "4月话题分享和置顶联系人；4月1日医生小程序；4月11-17日互动H5分享与小红书/抖音种草；4月18-21日“置顶说明”线下体验；5月15-20日音乐人合作发歌；5月27-6月2日528全民爱发日公益活动；6月16日线上公益植发活动。",
+      "evidence_locations": ["page 12", "page 13", "page 14", "page 15", "page 16", "page 17", "page 19", "page 20"]
+    },
+    "brand_cooperation": {
+      "value": "拟与网易云音乐/音乐人合作发布《置顶》歌曲和MV，结合广告人、学生、小程序互动、公益植发等资源，形成内容传播与咨询转化组合。",
+      "evidence_locations": ["page 17", "page 18", "page 20"]
+    },
+    "visual_or_ip_design": {
+      "value": "整体PPT采用浅蓝+米黄手账网格风格；拟设计医生IP“董医生”，年轻化卡通医生形象，突出专业可信、亲和互动和毛发健康知识解读。",
+      "evidence_locations": ["page 22", "page 23", "page 24"]
+    },
+    "ppt_style_or_layout": {
+      "value": "方案版式为学生手账/网格纸风格，浅蓝波浪边框、米黄色底纹、大字目录和阶段说明，视觉年轻清新但医疗专业感较弱。",
+      "evidence_locations": ["page 1", "page 3", "page 21", "page 25"]
+    },
+    "short_video_or_social_content": {
+      "value": "拟通过微博、抖音、小红书、B站、知乎、公众号、小程序、H5等矩阵传播，设置话题互动、种草图文、视频/MV、医生科普内容和问答互动。",
+      "evidence_locations": ["page 15", "page 17", "page 26"]
+    },
+    "offline_activation_or_store_design": {
+      "value": "方案出现“置顶说明”线下体验设想，以快闪式互动空间承接线上关注，但页面信息更偏概念，具体动线、服务流程和咨询转化触点尚不充分。",
+      "evidence_locations": ["page 16", "page 24"]
+    },
+    "media_schedule": {
+      "value": "媒介包括微信朋友圈广告、H5、B站、知乎、抖音、小红书、快手等，分阶段投放；预算表合计约46W。",
+      "evidence_locations": ["page 26", "page 27"]
+    },
+    "budget_structure": {
+      "value": "预算表列出话题分享、置顶联系人、医生小程序、互动H5、置顶广告人、网易云音乐合作、女生节、528公益活动、公益植发活动等项目，合计46W。",
+      "evidence_locations": ["page 27"]
+    }
+  },
+  "notes": [
+    "原PDF为图片扫描型，pypdf文本抽取为空；本summary基于页面渲染图人工视觉读取整理。",
+    "同品牌/同公司案例默认排除，不纳入评分。"
+  ]
+}

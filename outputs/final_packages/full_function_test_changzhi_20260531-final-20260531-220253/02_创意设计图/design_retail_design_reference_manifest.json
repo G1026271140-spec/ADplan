@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "design_part": "原创终端店面 / 快闪 / 展陈设计参考",
+      "reference_brand": "canvas-design brief",
+      "planning_reference_value": "Add-on",
+      "judgment_label": "done",
+      "optimization_suggestion": "空间设计参考板：主透视图、平面动线、门头识别、展陈模块、互动点、收银或转化承接点。",
+      "prompt": "Original fictional retail pop-up and exhibition design reference board, believable modular buildable space, large hero perspective view, small top-down customer journey plan, entrance threshold, modular hero display, interaction trial point, conversion counter, photo-friendly memory point, operational circulation clarity, metal frame plywood textile translucent acrylic lightbox and replaceable graphic panels, premium spatial design presentation, neutral signage placeholders only. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.",
+      "status": "done",
+      "image_filename": "设计参考_原创品牌_Add-on_终端店面快闪展陈设计参考图.jpg",
+      "prompt_filename": "设计参考图_PROMPTS.txt",
+      "per_image_prompt_filename": "设计参考_原创品牌_Add-on_终端店面快闪展陈设计参考图_PROMPT.txt"
+    }
+  ]
+}

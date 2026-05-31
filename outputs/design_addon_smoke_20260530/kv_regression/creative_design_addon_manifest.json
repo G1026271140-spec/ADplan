@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-05-30T22:38:03",
+  "addon": "平面广告_KV_海报设计参考图",
+  "profile_id": "key_visual_design_reference",
+  "workflow": [
+    "canvas-design visual philosophy / brief",
+    "image-generation-sh-imgref-gpt-image-2 generation",
+    "download image asset",
+    "write 创意设计BRIEF汇总 workbook sheet",
+    "preview with report + design_images modules"
+  ],
+  "workbook": "E:\\智能体作业\\adplan-auditor-agent\\outputs\\design_addon_smoke_20260530\\kv_regression\\creative_design_addon.xlsx",
+  "items": [
+    {
+      "design_topic": "原创平面广告 / KV / 海报设计参考",
+      "addon_mode": "平面广告_KV_海报设计参考图 / 创意设计 Add-on 参数化模式",
+      "philosophy_name": "Focused Campaign Signal",
+      "canvas_brief": "Create an original campaign key-visual reference, designed for fast recognition across poster, social feed, and outdoor adaptation. Use one dominant visual idea, a disciplined hierarchy, a stable safe area, and enough negative space for later copy placement. Show a presentation-ready hero poster with two small format adaptation thumbnails. The generated image should demonstrate composition and art direction without relying on readable copy. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.",
+      "visual_direction": "主 KV 海报参考板：核心视觉、留白区、竖版与方形适配缩略图、材质与灯光说明。",
+      "color_material": "使用原创多色层次，控制主色、辅助色和强调色比例；根据主题选择摄影或高完成度插画质感。",
+      "composition": "单一视觉锚点，明确标题安全区、产品或概念焦点、CTA 预留区，并展示跨尺寸适配。",
+      "text_rule": "以无文字或占位块表达信息层级；不生成真实品牌文案、口号或伪造小字。",
+      "do_not_copy": "不得照搬现有海报构图、品牌主视觉、摄影风格组合、口号、Logo、包装或活动版式。",
+      "image_prompt": "Original fictional campaign key visual poster design reference board, one dominant memorable visual idea, premium commercial art direction, strong visual hierarchy, spacious copy-safe zones, hero portrait poster plus two small square and vertical adaptation thumbnails, sophisticated lighting, refined material details, balanced multicolor palette, clean presentation-ready layout, placeholder blocks only, no readable marketing copy. Use an original fictional brand system. Do not include real logos, existing brand names, copied slogans, trademarked characters, protected packaging, copied layouts, watermarks, or legible promotional copy.",
+      "generation_status": "prompt_only",
+      "image_filename": "",
+      "dst_url": "",
+      "notes": "Dry run: image generation not executed."
+    }
+  ]
+}

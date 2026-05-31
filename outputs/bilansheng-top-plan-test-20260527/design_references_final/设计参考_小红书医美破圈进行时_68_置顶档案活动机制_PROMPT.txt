@@ -1,0 +1,7 @@
+编号：1
+参考的策划案品牌：小红书医美破圈进行时
+策划参考值：68
+设计的是哪一部分：置顶档案活动机制
+
+PROMPT:
+Create an original Chinese medical-aesthetic campaign concept board for a hair-health and hairline-care activation. Theme: 'Top Priority Hairline File' user journey. Show a trustworthy hair follicle diagnostic experience, mobile self-test, doctor Q&A, appointment conversion, recovery diary, and shareable progress card. Visual language: professional medical white, fresh follicle green, calm deep teal, subtle hair-strand line graphics, clean UI panels, realistic clinic service touchpoints. Do not use any real brand logo, real slogan, celebrity, trademarked character, or copy the layout/color system of Xiaohongshu, Dingxiang Doctor, or any known campaign. Presentation-ready advertising proposal board, detailed but clean, Chinese labels allowed as generic UI placeholders only.

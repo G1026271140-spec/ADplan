@@ -1,0 +1,17 @@
+web_search = "live"
+
+[mcp_servers.local_cases]
+command = "python"
+args = ["scripts\\mcp_local_cases_server.py"]
+cwd = "..\\adplan-local-cases-mcp"
+enabled = true
+startup_timeout_sec = 20
+tool_timeout_sec = 120
+
+[mcp_servers.local_cases.env]
+PYTHONUTF8 = "1"
+PYTHONIOENCODING = "utf-8"
+LOCAL_CASE_LIBRARY_ROOT = "..\\策划案数据库"
+LOCAL_CASE_INDEX = "index\\local_cases_relocated.sqlite"
+MAX_SNIPPET_CHARS = "800"
+DEFAULT_TOP_K = "10"

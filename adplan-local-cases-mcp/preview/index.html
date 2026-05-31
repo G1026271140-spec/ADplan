@@ -1,0 +1,1599 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>商业策划案例知识库</title>
+  <style>
+    :root {
+      --bg: #f5f5f1;
+      --panel: #ffffff;
+      --ink: #1f2428;
+      --muted: #687076;
+      --line: #d9ded7;
+      --green: #2f7d62;
+      --red: #b44e4e;
+      --blue: #366e9f;
+      --gold: #9a6b16;
+      --violet: #755c9b;
+      --tier-90: #edf8f0;
+      --tier-50: #f6f8e9;
+      --tier-30: #fbf4e5;
+      --shadow: 0 10px 24px rgba(18, 28, 35, 0.08);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif; }
+    body { letter-spacing: 0; }
+    header {
+      display: grid;
+      grid-template-columns: minmax(260px, 1fr) auto;
+      gap: 18px;
+      align-items: end;
+      padding: 22px 28px 16px;
+      border-bottom: 1px solid var(--line);
+      background: #fbfbf8;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 2.4vw, 34px);
+      line-height: 1.15;
+      font-weight: 780;
+    }
+    .sub {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+    }
+    input, select, button {
+      height: 36px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: var(--ink);
+      border-radius: 6px;
+      font: inherit;
+      font-size: 13px;
+    }
+    input {
+      width: min(340px, 46vw);
+      padding: 0 12px;
+    }
+    select { padding: 0 30px 0 10px; }
+    button {
+      padding: 0 12px;
+      cursor: pointer;
+      font-weight: 650;
+    }
+    button.primary {
+      color: #fff;
+      border-color: var(--green);
+      background: var(--green);
+    }
+    main {
+      display: grid;
+      grid-template-columns: 360px minmax(0, 1fr);
+      align-items: start;
+      min-height: calc(100vh - 84px);
+    }
+    aside {
+      border-right: 1px solid var(--line);
+      padding: 18px;
+      background: #f1f3ef;
+      position: sticky;
+      top: 84px;
+      height: calc(100vh - 84px);
+      overflow: auto;
+      z-index: 3;
+    }
+    .section-title {
+      margin: 18px 0 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #454d51;
+      text-transform: uppercase;
+    }
+    .section-title:first-child { margin-top: 0; }
+    .chips {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 7px;
+    }
+    .chip {
+      display: grid;
+      grid-template-columns: 30px minmax(0, 1fr) auto auto;
+      align-items: center;
+      gap: 8px;
+      min-height: 38px;
+      padding: 7px 9px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 7px;
+      cursor: pointer;
+      box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02);
+    }
+    .chip.active {
+      border-color: var(--green);
+      box-shadow: 0 0 0 2px rgba(47, 125, 98, 0.16);
+    }
+    .chip .code {
+      display: grid;
+      place-items: center;
+      min-width: 28px;
+      height: 24px;
+      border-radius: 5px;
+      color: #fff;
+      font-weight: 800;
+      font-size: 12px;
+    }
+    .chip .name {
+      min-width: 0;
+      font-size: 13px;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+      line-height: 1.25;
+    }
+    .chip .name small {
+      display: inline;
+      color: #677178;
+      font-size: 11px;
+      font-weight: 650;
+      margin-left: 4px;
+    }
+    .chip .count {
+      color: var(--muted);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+    .dim-info-btn {
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 6px;
+      border: 1px solid #ccd5cf;
+      background: #f7faf7;
+      color: #365f4d;
+      font-size: 11px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .dimension-flyout {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: min(440px, 86vw);
+      max-height: min(72vh, 760px);
+      overflow: auto;
+      border: 1px solid #d6ddd4;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.98);
+      box-shadow: 0 14px 36px rgba(18, 28, 35, 0.18);
+      padding: 12px;
+      z-index: 30;
+      pointer-events: auto;
+      transform: translateX(-14px) scale(0.98);
+      opacity: 0;
+      visibility: hidden;
+      transition: transform 0.16s ease, opacity 0.16s ease, visibility 0.16s ease;
+    }
+    .dimension-flyout.open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(0) scale(1);
+    }
+    .dimension-flyout .dimension-guide {
+      display: grid;
+      gap: 10px;
+    }
+    .dimension-flyout .dimension-guide-card {
+      border: 1px solid #e0e6df;
+      border-radius: 8px;
+      background: #fcfdfb;
+      padding: 10px;
+    }
+    .dimension-flyout .dimension-guide-card h4 {
+      margin: 0 0 6px;
+      font-size: 14px;
+      line-height: 1.35;
+    }
+    .dimension-flyout .dimension-guide-card p {
+      margin: 0;
+      color: #3e494f;
+      font-size: 12px;
+      line-height: 1.65;
+    }
+    .dimension-flyout .dimension-guide-list {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .dimension-flyout .dimension-guide-list li {
+      border: 1px solid #dfe5dd;
+      border-radius: 7px;
+      background: #fff;
+      padding: 9px;
+      font-size: 12px;
+      line-height: 1.6;
+      color: #334047;
+    }
+    .model-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .model-tab {
+      height: 36px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--panel);
+      font-weight: 800;
+      color: #465158;
+    }
+    .model-tab.active {
+      background: #2f7d62;
+      color: #fff;
+      border-color: #2f7d62;
+    }
+    .content { padding: 18px 22px 28px; min-width: 0; }
+    .metric-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(120px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .metric {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      box-shadow: var(--shadow);
+    }
+    .metric strong {
+      display: block;
+      font-size: 24px;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+    .metric span { color: var(--muted); font-size: 12px; }
+    .board {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+    }
+    #laneActive {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      align-items: start;
+    }
+    .lane { min-width: 0; }
+    .lane h2 {
+      margin: 7px 0 10px;
+      font-size: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .lane h2 span {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .case-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 10px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: border-color 0.12s ease, transform 0.12s ease;
+    }
+    .case-card:hover { border-color: #b9c0b6; transform: translateY(-1px); }
+    .case-card.tier-90 { background: var(--tier-90); border-color: #cfe7d8; }
+    .case-card.tier-50 { background: var(--tier-50); border-color: #e0e6b7; }
+    .case-card.tier-30 { background: var(--tier-30); border-color: #ead8a8; }
+    .case-card.has-note {
+      background: #fff8e8;
+      border-color: #ead39d;
+    }
+    .case-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) clamp(240px, 21vw, 340px);
+      gap: 12px;
+      align-items: start;
+    }
+    .file-name {
+      font-size: 14px;
+      line-height: 1.35;
+      font-weight: 780;
+      overflow-wrap: anywhere;
+      margin-bottom: 9px;
+    }
+    .tags {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 9px;
+    }
+    .tag {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px 7px;
+      font-size: 12px;
+      background: rgba(255,255,255,0.82);
+      color: #384044;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .tag.custom-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border-color: rgba(0, 0, 0, 0.06);
+      font-weight: 700;
+    }
+    .tag.custom-tag .tag-x {
+      border: 0;
+      background: transparent;
+      color: inherit;
+      height: 16px;
+      width: 16px;
+      padding: 0;
+      font-size: 12px;
+      line-height: 1;
+      cursor: pointer;
+      opacity: 0.72;
+    }
+    .snippet {
+      color: #4b555b;
+      font-size: 12px;
+      line-height: 1.6;
+      display: -webkit-box;
+      -webkit-line-clamp: 6;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 112px;
+    }
+    .card-actions {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin: 12px 0 10px;
+    }
+    .note-box {
+      margin-top: 10px;
+      display: grid;
+      gap: 6px;
+    }
+    .note-box textarea {
+      width: 100%;
+      min-height: 74px;
+      resize: vertical;
+      border: 1px solid #d9ded7;
+      border-radius: 7px;
+      padding: 8px 10px;
+      background: rgba(255,255,255,0.78);
+      color: #2f383d;
+      font: 12px/1.55 "Microsoft YaHei", Arial, sans-serif;
+    }
+    .note-box textarea:focus {
+      outline: none;
+      border-color: #9fb9aa;
+      box-shadow: 0 0 0 2px rgba(47, 125, 98, 0.12);
+    }
+    .note-tools {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 11px;
+    }
+    .note-history {
+      display: grid;
+      gap: 6px;
+      padding-top: 2px;
+    }
+    .note-history-toggle {
+      height: 26px;
+      padding: 0 10px;
+      border-radius: 6px;
+      border: 1px solid #d0d7d1;
+      background: #f7faf7;
+      color: #436051;
+      font-size: 11px;
+      font-weight: 700;
+      width: fit-content;
+    }
+    .note-history-panel {
+      display: none;
+      border: 1px solid #d9ded7;
+      border-radius: 7px;
+      background: rgba(255,255,255,0.82);
+      padding: 8px;
+      gap: 8px;
+    }
+    .note-history-panel.open {
+      display: grid;
+    }
+    .note-history-item {
+      display: grid;
+      gap: 6px;
+      padding: 8px;
+      border: 1px solid #e1e6df;
+      border-radius: 6px;
+      background: #fff;
+    }
+    .note-history-item-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      align-items: center;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .note-history-item pre {
+      margin: 0;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: 12px/1.5 "Microsoft YaHei", Arial, sans-serif;
+      color: #304147;
+    }
+    .note-history-empty {
+      color: var(--muted);
+      font-size: 11px;
+      padding: 6px 2px;
+    }
+    .action-btn {
+      height: 34px;
+      padding: 0 14px;
+      border-radius: 6px;
+      font-weight: 800;
+      border: 1px solid #c8d2ca;
+      background: #f8fbf7;
+      color: #365f4d;
+    }
+    .action-btn.primary {
+      border-color: var(--green);
+      background: var(--green);
+      color: #fff;
+    }
+    .action-btn.big {
+      height: 38px;
+      padding: 0 18px;
+      font-size: 14px;
+    }
+    .score-rings {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(126px, 1fr));
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .score-ring {
+      position: relative;
+      display: grid;
+      grid-template-columns: 58px minmax(0, 1fr);
+      gap: 8px;
+      align-items: center;
+      border: 1px solid #dbe3db;
+      border-radius: 8px;
+      padding: 8px;
+      min-width: 0;
+      background: rgba(255,255,255,0.55);
+    }
+    .score-ring:hover {
+      border-color: #bcc8be;
+      background: rgba(255,255,255,0.84);
+    }
+    .score-ring .ring {
+      position: relative;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: conic-gradient(var(--ring-color, var(--green)) calc(var(--pct) * 1%), #e6e9e5 0);
+    }
+    .score-ring .ring::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border-radius: 50%;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,0.04);
+    }
+    .score-ring .ring span {
+      position: relative;
+      z-index: 1;
+      font-size: 13px;
+      font-weight: 800;
+      color: #324047;
+      font-variant-numeric: tabular-nums;
+    }
+    .score-ring .meta {
+      min-width: 0;
+      display: grid;
+      gap: 2px;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.4;
+    }
+    .score-ring .meta b {
+      color: #283137;
+      font-size: 12px;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+    .preview-thumb {
+      width: 100%;
+      min-height: 300px;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 8px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(244,246,242,0.98));
+      padding: 10px;
+      text-align: left;
+      cursor: pointer;
+      display: grid;
+      grid-template-rows: auto auto auto auto;
+      gap: 8px;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.35);
+    }
+    .preview-shot {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 6px;
+      border: 1px solid #dfe4dc;
+      background: #fff;
+      object-fit: contain;
+      object-position: top center;
+      box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+      justify-self: center;
+    }
+    .thumb-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .thumb-page {
+      font-size: 12px;
+      color: #495259;
+      font-weight: 700;
+    }
+    .thumb-body {
+      border: 1px solid #dfe4dc;
+      border-radius: 6px;
+      background: #fff;
+      padding: 8px;
+      font-size: 11px;
+      line-height: 1.5;
+      color: #4b555b;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 5;
+      -webkit-box-orient: vertical;
+      min-height: 84px;
+    }
+    .thumb-foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      align-items: center;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .link-btn {
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 6px;
+      border: 1px solid #c9d3ca;
+      background: #f8fbf7;
+      color: #365f4d;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .drawer-tagbar {
+      padding: 10px 18px 12px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .tag-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #2f3a3f;
+    }
+    .tag-chip .chip-x {
+      border: 0;
+      background: transparent;
+      color: inherit;
+      padding: 0;
+      width: 16px;
+      height: 16px;
+      line-height: 1;
+      cursor: pointer;
+      opacity: 0.7;
+    }
+    .tag-chip.add {
+      background: #f5faf7;
+      border-color: #cfe0d5;
+      color: #2f6a53;
+    }
+    .custom-tag-list {
+      display: grid;
+      gap: 7px;
+    }
+    .custom-tag-row {
+      display: grid;
+      grid-template-columns: 16px minmax(0, 1fr) auto auto auto;
+      gap: 8px;
+      align-items: center;
+      min-height: 40px;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--panel);
+      cursor: pointer;
+    }
+    .custom-tag-row.active {
+      border-color: var(--green);
+      box-shadow: 0 0 0 2px rgba(47, 125, 98, 0.15);
+    }
+    .custom-tag-row .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+    .custom-tag-row .name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .custom-tag-row .count {
+      color: var(--muted);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+    .mini-btn {
+      height: 24px;
+      padding: 0 8px;
+      border-radius: 6px;
+      border: 1px solid #c9d3ca;
+      background: #f8fbf7;
+      color: #45634f;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .custom-tag-empty {
+      padding: 12px 10px;
+      color: var(--muted);
+      font-size: 12px;
+      border: 1px dashed var(--line);
+      border-radius: 7px;
+      background: rgba(255,255,255,0.55);
+    }
+    .rel-badge {
+      display: inline-flex;
+      align-items: center;
+      height: 20px;
+      padding: 0 7px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #374045;
+      background: rgba(255,255,255,0.9);
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+    .empty {
+      padding: 36px 10px;
+      color: var(--muted);
+      text-align: center;
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+      background: rgba(255,255,255,0.55);
+    }
+    .drawer {
+      position: fixed;
+      inset: 0 0 0 auto;
+      width: min(840px, 96vw);
+      background: var(--panel);
+      box-shadow: -18px 0 44px rgba(18, 28, 35, 0.18);
+      border-left: 1px solid var(--line);
+      transform: translateX(102%);
+      transition: transform 0.18s ease;
+      z-index: 20;
+      display: grid;
+      grid-template-rows: auto auto auto 1fr;
+    }
+    .drawer.open { transform: translateX(0); }
+    .drawer-head {
+      padding: 16px 18px 12px;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      align-items: start;
+    }
+    .drawer h3 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+    .drawer-meta {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 6px;
+      overflow-wrap: anywhere;
+    }
+    .drawer-controls {
+      padding: 12px 18px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .pager {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .pager .page {
+      min-width: 88px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #3e474c;
+    }
+    .drawer-body {
+      padding: 16px 18px 26px;
+      overflow: auto;
+      display: grid;
+      gap: 12px;
+    }
+    .page-sheet {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: linear-gradient(180deg, #ffffff, #f8faf6);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      min-height: 360px;
+    }
+    .page-sheet .page-label {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .page-sheet .page-title {
+      font-size: 14px;
+      font-weight: 780;
+      margin-bottom: 10px;
+      overflow-wrap: anywhere;
+    }
+    .page-visual {
+      width: 100%;
+      max-height: 640px;
+      object-fit: contain;
+      object-position: top center;
+      border: 1px solid #dfe4dc;
+      border-radius: 8px;
+      background: #fff;
+      margin-bottom: 12px;
+    }
+    .page-sheet pre {
+      margin: 0;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: 12px/1.7 "Microsoft YaHei", Arial, sans-serif;
+      color: #334047;
+    }
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .score-box {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px;
+      min-width: 0;
+    }
+    .score-box b {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 13px;
+    }
+    .score-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 3px 0;
+      font-size: 12px;
+      color: #444d52;
+    }
+    .score-table {
+      display: grid;
+      gap: 10px;
+    }
+    .score-note {
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 1120px) {
+      main { grid-template-columns: 300px minmax(0, 1fr); }
+      .board { grid-template-columns: 1fr; }
+      .metric-row { grid-template-columns: repeat(2, minmax(120px, 1fr)); }
+      .case-grid { grid-template-columns: 1fr; }
+      #laneActive { grid-template-columns: 1fr; }
+      .score-rings { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      header { grid-template-columns: 1fr; padding: 16px; position: static; }
+      .toolbar { justify-content: stretch; }
+      input, select, button { width: 100%; }
+      main { grid-template-columns: 1fr; }
+      aside { border-right: 0; border-bottom: 1px solid var(--line); position: static; height: auto; overflow: visible; }
+      .metric-row { grid-template-columns: 1fr 1fr; }
+      .score-grid { grid-template-columns: 1fr; }
+      .drawer { width: 100vw; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>商业策划案例知识库</h1>
+      <div class="sub">
+        <span id="syncState">同步中</span>
+        <span id="dbState">读取数据库</span>
+      </div>
+    </div>
+    <div class="toolbar">
+      <input id="query" placeholder="游戏、汽车、出圈、打卡、文案..." />
+      <select id="limit">
+        <option value="60">60 条</option>
+        <option value="120">120 条</option>
+        <option value="200">200 条</option>
+      </select>
+      <button id="resetBtn">清空</button>
+      <button id="syncBtn" class="primary">同步</button>
+    </div>
+  </header>
+  <main>
+    <aside>
+      <div class="model-tabs">
+        <button class="model-tab active" data-model="SHIFT">SHIFT</button>
+        <button class="model-tab" data-model="ROTATE">ROTATE</button>
+        <button class="model-tab" data-model="CONTEXT">环境要素</button>
+      </div>
+      <div class="section-title">SHIFT 飞轮 <span>主维度</span></div>
+      <div id="shiftChips" class="chips"></div>
+      <div class="section-title">ROTATE 操作 <span>创意动作</span></div>
+      <div id="rotateChips" class="chips"></div>
+      <div class="section-title">环境要素环 <span>落地背景</span></div>
+      <div id="contextChips" class="chips"></div>
+      <div class="section-title">自定义标签 <button id="newTagBtn">新增</button></div>
+      <div id="customTagChips" class="custom-tag-list"></div>
+    </aside>
+    <section class="content">
+      <div class="metric-row">
+        <div class="metric"><strong id="fileCount">0</strong><span>文件</span></div>
+        <div class="metric"><strong id="chunkCount">0</strong><span>文本片段</span></div>
+        <div class="metric"><strong id="resultCount">0</strong><span>当前结果</span></div>
+        <div class="metric"><strong id="typeCount">0</strong><span>文件类型</span></div>
+      </div>
+      <div class="board">
+        <div class="lane">
+          <h2 id="laneActiveTitle">SHIFT 分类 <span id="laneActiveCount">0</span></h2>
+          <div id="laneActive"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <h3 id="drawerTitle"></h3>
+        <div id="drawerMeta" class="drawer-meta"></div>
+      </div>
+      <button id="closeDrawer">关闭</button>
+    </div>
+    <div id="drawerTagBar" class="drawer-tagbar"></div>
+    <div class="drawer-controls">
+      <div class="pager">
+        <button id="prevPage">上一页</button>
+        <div class="page" id="pageIndex">1 / 1</div>
+        <button id="nextPage">下一页</button>
+      </div>
+      <div class="score-note" id="pageHint"></div>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+  </div>
+
+  <div id="dimensionFlyout" class="dimension-flyout" aria-hidden="true"></div>
+
+  <script>
+    const state = {
+      taxonomy: null,
+      stats: null,
+      cases: [],
+      filters: { shift: "", rotate: "", context: "" },
+      customTags: [],
+      tagFilter: "",
+      noteHistory: {},
+      drawer: { file: null, chunks: [], index: 0 },
+      dimensionFlyout: { model: "", id: "", open: false },
+      activeModel: "SHIFT"
+    };
+
+    const $ = id => document.getElementById(id);
+    const labelMap = {};
+    let dimensionHideTimer = 0;
+
+    function escapeHtml(str) {
+      return String(str || "").replace(/[&<>"']/g, s => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[s]));
+    }
+
+    function codeColor(model, id) {
+      if (model === "SHIFT") return { S: "#b44e4e", H: "#9a6b16", I: "#2f7d62", F: "#366e9f", T: "#755c9b" }[id] || "#2f7d62";
+      if (model === "ROTATE") return "#b44e4e";
+      return "#2f7d62";
+    }
+
+    async function getJson(url) {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(await res.text());
+      return res.json();
+    }
+
+    function label(model, id) {
+      return labelMap[`${model}:${id}`]?.short || id || "未分类";
+    }
+
+    function buildLabels() {
+      for (const [model, dims] of Object.entries(state.taxonomy.models)) {
+        dims.forEach(d => labelMap[`${model}:${d.id}`] = d);
+      }
+    }
+
+    function heatCount(model, id) {
+      return state.stats?.heatmap?.find(x => x.model === model && x.dimension_id === id)?.count || 0;
+    }
+
+    function dimensionBy(model, id) {
+      return state.taxonomy?.models?.[model]?.find(d => d.id === id) || null;
+    }
+
+    function tagCount(tagId) {
+      return state.customTags.find(t => String(t.tag_id) === String(tagId))?.file_count || 0;
+    }
+
+    function tagColor(tag) {
+      return tag?.color || "#dfeadf";
+    }
+
+    function customTagClass(tag, active = false) {
+      return `custom-tag-row${active ? " active" : ""}`;
+    }
+
+    function chip(model, dim, group) {
+      const active = state.filters[group] === dim.id;
+      return `<div class="chip ${active ? "active" : ""}" data-group="${group}" data-id="${dim.id}">
+        <span class="code" style="background:${codeColor(model, dim.id)}">${dim.id.replace("T1","T").replace("T2","T-")}</span>
+        <span class="name" title="${dim.label}">${dim.short}<small> ${escapeHtml(dim.english || "")}</small></span>
+        <span class="count">${heatCount(model, dim.id)}</span>
+        <button class="dim-info-btn" data-dim-info="${model}:${dim.id}">解读</button>
+      </div>`;
+    }
+
+    function relevanceClass(tier) {
+      return tier === 90 ? "tier-90" : tier === 50 ? "tier-50" : tier === 30 ? "tier-30" : "";
+    }
+
+    function activeModelLabel() {
+      return state.activeModel === "SHIFT" ? "SHIFT 分类" : state.activeModel === "ROTATE" ? "ROTATE 分类" : "环境要素";
+    }
+
+    function activeScores(item) {
+      if (state.activeModel === "SHIFT") return item.shift_scores_json;
+      if (state.activeModel === "ROTATE") return item.rotate_scores_json;
+      return item.context_scores_json;
+    }
+
+    function activeTags(item) {
+      if (state.activeModel === "SHIFT") return label("SHIFT", item.primary_shift);
+      if (state.activeModel === "ROTATE") return label("ROTATE", item.primary_rotate);
+      return label("CONTEXT", item.primary_context);
+    }
+
+    function setActiveModel(model) {
+      state.activeModel = model;
+      document.querySelectorAll(".model-tab").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.model === model);
+      });
+      $("laneActiveTitle").childNodes[0].nodeValue = `${activeModelLabel()} `;
+      renderCases();
+    }
+
+    function renderChips() {
+      $("shiftChips").innerHTML = state.taxonomy.models.SHIFT.map(d => chip("SHIFT", d, "shift")).join("");
+      $("rotateChips").innerHTML = state.taxonomy.models.ROTATE.map(d => chip("ROTATE", d, "rotate")).join("");
+      $("contextChips").innerHTML = state.taxonomy.models.CONTEXT.map(d => chip("CONTEXT", d, "context")).join("");
+      document.querySelectorAll(".chip").forEach(el => el.onclick = () => {
+        const group = el.dataset.group;
+        const model = group === "shift" ? "SHIFT" : group === "rotate" ? "ROTATE" : "CONTEXT";
+        state.filters[group] = state.filters[group] === el.dataset.id ? "" : el.dataset.id;
+        setActiveModel(model);
+        loadCases();
+      });
+      document.querySelectorAll("[data-dim-info]").forEach(btn => {
+        const [model, id] = btn.dataset.dimInfo.split(":");
+        const host = btn.closest(".chip");
+        if (!host) return;
+        host.onmouseenter = () => showDimensionFlyout(model, id, host);
+        host.onmouseleave = () => scheduleHideDimensionFlyout();
+        btn.onmouseenter = () => showDimensionFlyout(model, id, host);
+        btn.onmouseleave = () => scheduleHideDimensionFlyout();
+      });
+    }
+
+    function scoreExplanation(model, id, value, pct, max) {
+      const name = label(model, id);
+      if (value <= 0) return `${model} · ${name} 未命中`;
+      if (pct >= 80) return `${model} · ${name} 命中很强，当前维度排位靠前，${value} 分，占该卡片最高分的 ${pct}%。`;
+      if (pct >= 50) return `${model} · ${name} 命中较明显，${value} 分，占该卡片最高分的 ${pct}%。`;
+      return `${model} · ${name} 有一定相关性，${value} 分，占该卡片最高分的 ${pct}%。`;
+    }
+
+    function scoreRing(model, id, value, max) {
+      const pct = max > 0 ? Math.round((value / max) * 100) : 0;
+      const title = escapeHtml(scoreExplanation(model, id, value, pct, max));
+      return `<div class="score-ring" title="${title}">
+        <div class="ring" style="--pct:${pct}; --ring-color:${codeColor(model, id)}"><span>${pct}%</span></div>
+        <div class="meta"><b>${escapeHtml(label(model, id))}</b><span>${value} 分</span></div>
+      </div>`;
+    }
+
+    function customTagPill(tag, fileId, removable = false) {
+      const color = tagColor(tag);
+      const style = `background:${color};`;
+      if (removable) {
+        return `<span class="tag custom-tag" style="${style}" title="点击移除">${escapeHtml(tag.name)}<button class="tag-x" data-remove-tag="${fileId}:${tag.tag_id}" aria-label="移除标签">×</button></span>`;
+      }
+      return `<span class="tag custom-tag" style="${style}">${escapeHtml(tag.name)}</span>`;
+    }
+
+    function renderCustomTags() {
+      const rows = [
+        `<div class="custom-tag-row ${state.tagFilter ? "" : "active"}" data-tag-filter="">`,
+        `<span class="swatch" style="background:#dfeadf"></span>`,
+        `<span class="name">全部标签</span>`,
+        `<span class="count">${state.customTags.reduce((sum, t) => sum + Number(t.file_count || 0), 0)}</span>`,
+        `</div>`
+      ];
+      state.customTags.forEach(tag => {
+        rows.push(`<div class="${customTagClass(tag, String(state.tagFilter) === String(tag.tag_id))}" data-tag-filter="${tag.tag_id}">
+          <span class="swatch" style="background:${escapeHtml(tagColor(tag))}"></span>
+          <span class="name" title="${escapeHtml(tag.name)}">${escapeHtml(tag.name)}</span>
+          <span class="count">${tag.file_count || 0}</span>
+          <button class="mini-btn" data-tag-edit="${tag.tag_id}">改</button>
+          <button class="mini-btn" data-tag-delete="${tag.tag_id}">删</button>
+        </div>`);
+      });
+      $("customTagChips").innerHTML = rows.join("") || `<div class="custom-tag-empty">还没有自定义标签。</div>`;
+      document.querySelectorAll("[data-tag-filter]").forEach(el => {
+        el.onclick = () => {
+          state.tagFilter = state.tagFilter === el.dataset.tagFilter ? "" : (el.dataset.tagFilter || "");
+          loadCases();
+        };
+      });
+      document.querySelectorAll("[data-tag-edit]").forEach(btn => {
+        btn.onclick = e => {
+          e.stopPropagation();
+          promptEditTag(btn.dataset.tagEdit);
+        };
+      });
+      document.querySelectorAll("[data-tag-delete]").forEach(btn => {
+        btn.onclick = e => {
+          e.stopPropagation();
+          removeCustomTag(btn.dataset.tagDelete);
+        };
+      });
+    }
+
+    function renderDimensionGuide(model, id) {
+      const dim = dimensionBy(model, id);
+      if (!dim) return { title: "维度解读", meta: "", body: "" };
+      const title = `${dim.short}${dim.english ? ` ${dim.english}` : ""}`;
+      const meta = `${model} · ${dim.label}`;
+      const guide = dim.guide || [dim.description || ""];
+      const body = `
+        <div class="dimension-guide">
+          <div class="dimension-guide-card">
+            <h4>${escapeHtml(dim.label)}</h4>
+            <p>${escapeHtml(dim.description || "")}</p>
+          </div>
+          <ul class="dimension-guide-list">
+            ${guide.map(line => `<li>${escapeHtml(line)}</li>`).join("")}
+          </ul>
+        </div>
+      `;
+      return { title, meta, body };
+    }
+
+    function positionDimensionFlyout(host) {
+      const flyout = $("dimensionFlyout");
+      if (!host || !flyout) return;
+      const rect = host.getBoundingClientRect();
+      const gap = 12;
+      const preferredWidth = Math.min(440, Math.round(window.innerWidth * 0.86));
+      const maxWidth = preferredWidth;
+      const availableRight = window.innerWidth - rect.right - gap - 12;
+      const width = Math.min(maxWidth, Math.max(320, availableRight > 320 ? availableRight : maxWidth));
+      flyout.style.width = `${width}px`;
+      const left = Math.min(window.innerWidth - width - 12, Math.max(12, rect.right + gap));
+      const top = Math.min(window.innerHeight - 12, Math.max(12, rect.top - 6));
+      flyout.style.left = `${left}px`;
+      flyout.style.top = `${top}px`;
+      const maxH = Math.max(220, Math.min(window.innerHeight - top - 16, window.innerHeight * 0.72));
+      flyout.style.maxHeight = `${maxH}px`;
+    }
+
+    function showDimensionFlyout(model, id, host) {
+      const flyout = $("dimensionFlyout");
+      if (!flyout) return;
+      clearTimeout(dimensionHideTimer);
+      const payload = renderDimensionGuide(model, id);
+      flyout.innerHTML = payload.body || `<div class="empty">没有找到这个维度的说明。</div>`;
+      flyout.classList.add("open");
+      flyout.setAttribute("aria-hidden", "false");
+      positionDimensionFlyout(host);
+      flyout.onmouseenter = () => clearTimeout(dimensionHideTimer);
+      flyout.onmouseleave = () => scheduleHideDimensionFlyout();
+    }
+
+    function scheduleHideDimensionFlyout() {
+      clearTimeout(dimensionHideTimer);
+      dimensionHideTimer = window.setTimeout(() => {
+        const flyout = $("dimensionFlyout");
+        if (!flyout) return;
+        flyout.classList.remove("open");
+        flyout.setAttribute("aria-hidden", "true");
+      }, 120);
+    }
+
+    function previewText(item) {
+      return item.evidence_snippet || item.context_terms || item.rotate_terms || item.shift_terms || item.file_path || "";
+    }
+
+    function card(item) {
+      const scores = activeScores(item);
+      const max = Math.max(1, ...Object.values(scores));
+      const topScores = Object.entries(scores).sort((a, b) => b[1] - a[1]).slice(0, 3);
+      const customTags = item.custom_tags || [];
+      const noteText = item.note?.note_text || "";
+      const noteDate = item.note?.updated_at ? new Date(item.note.updated_at * 1000).toLocaleDateString() : "";
+      const relevance = item.relevance_pct > 0 ? `<span class="rel-badge">匹配 ${item.relevance_pct}%</span>` : "";
+      const pageCount = item.chunk_count || 0;
+      const imageVersion = Math.round(item.modified_ts || 0);
+      return `<article class="case-card ${item.has_note ? "has-note" : relevanceClass(item.relevance_tier)}" data-id="${item.file_id}" data-tier="${item.relevance_tier}">
+        <div class="case-grid">
+          <div>
+            <div class="file-name">${escapeHtml(item.file_name)}</div>
+            <div class="tags">
+              <span class="tag">${activeTags(item)}</span>
+              <span class="tag">${item.file_type}</span>
+              ${customTags.map(tag => customTagPill(tag, item.file_id, false)).join("")}
+            </div>
+            <div class="snippet">${escapeHtml(previewText(item))}</div>
+            <div class="card-actions">
+              <button class="action-btn primary big" data-reveal-file="${item.file_id}">定位文件</button>
+              <button class="action-btn big" data-assign-tag="${item.file_id}">打标签</button>
+            </div>
+            <div class="score-rings">${topScores.map(([id, val]) => scoreRing(state.activeModel, id, val, max)).join("")}</div>
+            <div class="note-box">
+              <textarea data-note-input="${item.file_id}" placeholder="添加备注，保存后会自动生成今日备注标签并标亮卡片">${escapeHtml(noteText)}</textarea>
+              <div class="note-tools">
+                <span>${noteText ? `已备注 ${noteDate}` : "未备注"}</span>
+                <button class="mini-btn" data-save-note="${item.file_id}">保存备注</button>
+              </div>
+              <div class="note-history">
+                <button class="note-history-toggle" data-note-history-toggle="${item.file_id}">历史备注 / 恢复</button>
+                <div class="note-history-panel" data-note-history-panel="${item.file_id}"></div>
+              </div>
+            </div>
+          </div>
+          <div class="preview-thumb" data-open-preview="${item.file_id}">
+            <div class="thumb-head">
+              <span>文件预览</span>
+              <span>${pageCount} 页</span>
+            </div>
+            <div class="thumb-page">${item.file_type.toUpperCase()} 预览</div>
+            <img class="preview-shot" src="/thumb/${item.file_id}.png?m=${imageVersion}" alt="${escapeHtml(item.file_name)} 预览图" loading="lazy" />
+            <div class="thumb-body">${escapeHtml(previewText(item).slice(0, 320))}</div>
+            <div class="thumb-foot">
+              ${relevance}
+              <button class="link-btn" data-reveal-file="${item.file_id}">定位文件</button>
+            </div>
+          </div>
+        </div>
+      </article>`;
+    }
+
+    function applyCaseBindings() {
+      document.querySelectorAll(".case-card").forEach(el => {
+        el.onclick = () => openCase(el.dataset.id);
+      });
+      document.querySelectorAll("[data-open-preview]").forEach(btn => {
+        btn.onclick = e => {
+          e.stopPropagation();
+          openCase(btn.dataset.openPreview);
+        };
+      });
+      document.querySelectorAll("[data-reveal-file]").forEach(btn => {
+        btn.onclick = e => {
+          e.stopPropagation();
+          revealFile(btn.dataset.revealFile);
+        };
+      });
+      document.querySelectorAll("[data-assign-tag]").forEach(btn => {
+        btn.onclick = e => {
+          e.stopPropagation();
+          assignTagToCase(btn.dataset.assignTag);
+        };
+      });
+      document.querySelectorAll("[data-remove-tag]").forEach(btn => {
+        btn.onclick = async e => {
+          e.stopPropagation();
+          const [fileId, tagId] = btn.dataset.removeTag.split(":");
+          await removeTagFromCase(fileId, tagId);
+        };
+      });
+      document.querySelectorAll("[data-save-note]").forEach(btn => {
+        btn.onclick = async e => {
+          e.stopPropagation();
+          const fileId = btn.dataset.saveNote;
+          const input = document.querySelector(`[data-note-input="${CSS.escape(fileId)}"]`);
+          await saveCaseNote(fileId, input ? input.value : "");
+        };
+      });
+      document.querySelectorAll("[data-note-history-toggle]").forEach(btn => {
+        btn.onclick = e => {
+          e.stopPropagation();
+          toggleNoteHistory(btn.dataset.noteHistoryToggle);
+        };
+      });
+      document.querySelectorAll("[data-note-input]").forEach(input => {
+        input.onclick = e => e.stopPropagation();
+      });
+    }
+
+    function renderCases() {
+      $("resultCount").textContent = state.cases.length;
+      const empty = `<div class="empty">没有匹配案例</div>`;
+      $("laneActive").innerHTML = state.cases.length ? state.cases.map(x => card(x)).join("") : empty;
+      $("laneActiveCount").textContent = state.cases.length;
+      applyCaseBindings();
+    }
+
+    async function loadStats() {
+      state.stats = await getJson("/api/stats");
+      $("fileCount").textContent = state.stats.files;
+      $("chunkCount").textContent = state.stats.chunks;
+      $("typeCount").textContent = state.stats.by_type.length;
+      const sync = state.stats.sync || {};
+      $("syncState").textContent = sync.status === "ok"
+        ? `最近同步 ${new Date(sync.finished_at * 1000).toLocaleTimeString()}`
+        : `同步状态 ${sync.status || "pending"}`;
+      $("dbState").textContent = `${state.stats.by_type.map(x => `${x.file_type}:${x.count}`).join("  ")}`;
+    }
+
+    async function loadCases() {
+      const params = new URLSearchParams({ q: $("query").value.trim(), limit: $("limit").value, ...state.filters });
+      if (state.tagFilter) params.set("tag_id", state.tagFilter);
+      state.cases = (await getJson(`/api/cases?${params}`)).results;
+      renderChips();
+      renderCustomTags();
+      renderCases();
+    }
+
+    function renderDrawerPage() {
+      const { file, chunks, index } = state.drawer;
+      if (!file) return;
+      const current = chunks[index];
+      $("drawerTitle").textContent = file.file_name;
+      $("drawerMeta").textContent = `${file.file_type.toUpperCase()} · ${file.file_path}`;
+      $("pageIndex").textContent = `${index + 1} / ${chunks.length || 1}`;
+      $("pageHint").textContent = `文件共 ${chunks.length || 0} 个分页片段`;
+      const drawerBody = $("drawerPage");
+      if (!current) {
+        drawerBody.innerHTML = `<div class="page-sheet"><div class="page-label"><span>空内容</span><span>${file.file_type}</span></div><div class="score-note">没有可展示的切片内容。</div></div>`;
+        return;
+      }
+      drawerBody.innerHTML = `<div class="page-sheet">
+        <div class="page-label"><span>${escapeHtml(current.location || `chunk ${current.chunk_id}`)}</span><span>第 ${index + 1} 页</span></div>
+        <div class="page-title">${escapeHtml(file.file_name)}</div>
+        <img class="page-visual" src="/page/${file.file_id}/${current.chunk_id}.png?m=${Math.round(file.modified_ts || 0)}" alt="${escapeHtml(file.file_name)} 第 ${index + 1} 页" />
+        <pre>${escapeHtml(current.snippet || current.text || "")}</pre>
+      </div>`;
+    }
+
+    async function revealFile(fileId) {
+      await getJson(`/api/reveal/${fileId}`);
+    }
+
+    async function refreshTags() {
+      const payload = await getJson("/api/tags");
+      state.customTags = payload.tags || [];
+      renderCustomTags();
+      renderCases();
+    }
+
+    function tagPromptColor(name, current = "") {
+      const palette = ["#dfeadf", "#e6f0fb", "#f7ecd8", "#f1e4f5", "#e6f5f5", "#fae3e1"];
+      if (current) return current;
+      const idx = [...String(name || "")].reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % palette.length;
+      return palette[idx];
+    }
+
+    async function promptCreateTag() {
+      const name = window.prompt("输入自定义标签名称");
+      if (!name) return;
+      const color = window.prompt("输入标签底色（可留空自动生成）", tagPromptColor(name));
+      await apiJson("/api/tags", "POST", { name, color });
+      await refreshTags();
+    }
+
+    async function apiJson(url, method, body) {
+      const res = await fetch(url, {
+        method,
+        headers: { "Content-Type": "application/json" },
+        body: body ? JSON.stringify(body) : "{}",
+      });
+      if (!res.ok) throw new Error(await res.text());
+      return res.json();
+    }
+
+    async function promptEditTag(tagId) {
+      const tag = state.customTags.find(t => String(t.tag_id) === String(tagId));
+      if (!tag) return;
+      const name = window.prompt("修改标签名称", tag.name);
+      if (!name) return;
+      const color = window.prompt("修改标签底色", tag.color || tagPromptColor(name));
+      await apiJson(`/api/tags/${tagId}`, "PUT", { name, color });
+      await refreshTags();
+    }
+
+    async function removeCustomTag(tagId) {
+      const tag = state.customTags.find(t => String(t.tag_id) === String(tagId));
+      if (!tag) return;
+      if (!window.confirm(`确定删除标签「${tag.name}」吗？`)) return;
+      await apiJson(`/api/tags/${tagId}`, "DELETE");
+      if (String(state.tagFilter) === String(tagId)) state.tagFilter = "";
+      await refreshTags();
+    }
+
+    async function assignTagToCase(fileId) {
+      const name = window.prompt("输入要添加的标签名称，已有同名标签会直接绑定；不存在则自动创建");
+      if (!name) return;
+      const match = state.customTags.find(t => t.name === name.trim());
+      if (match) {
+        await apiJson(`/api/case/${fileId}/tags`, "POST", { tag_id: match.tag_id });
+      } else {
+        await apiJson(`/api/case/${fileId}/tags`, "POST", { name, color: tagPromptColor(name) });
+      }
+      await refreshTags();
+      if (state.drawer.file?.file_id === fileId) {
+        await openCase(fileId);
+      }
+      await loadCases();
+    }
+
+    async function removeTagFromCase(fileId, tagId) {
+      await apiJson(`/api/case/${fileId}/tags/${tagId}`, "DELETE");
+      await refreshTags();
+      if (state.drawer.file?.file_id === fileId) {
+        await openCase(fileId);
+      }
+      await loadCases();
+    }
+
+    async function saveCaseNote(fileId, noteText) {
+      await apiJson(`/api/case/${fileId}/note`, "POST", { note_text: noteText });
+      await refreshTags();
+      if (state.drawer.file?.file_id === fileId) {
+        await openCase(fileId);
+      }
+      await loadCases();
+    }
+
+    async function loadNoteHistory(fileId) {
+      const payload = await getJson(`/api/case/${fileId}/note-history`);
+      state.noteHistory[fileId] = payload.history || [];
+      const panel = document.querySelector(`[data-note-history-panel="${CSS.escape(fileId)}"]`);
+      if (!panel) return;
+      if (!state.noteHistory[fileId].length) {
+        panel.innerHTML = `<div class="note-history-empty">还没有历史备注。</div>`;
+        panel.classList.add("open");
+        return;
+      }
+      panel.innerHTML = state.noteHistory[fileId].map(item => `
+        <div class="note-history-item">
+          <div class="note-history-item-head">
+            <span>${new Date(item.created_at * 1000).toLocaleString()}</span>
+            <button class="mini-btn" data-restore-note="${fileId}:${item.history_id}">恢复</button>
+          </div>
+          <pre>${escapeHtml(item.note_text)}</pre>
+        </div>
+      `).join("");
+      panel.classList.add("open");
+      panel.querySelectorAll("[data-restore-note]").forEach(btn => {
+        btn.onclick = async e => {
+          e.stopPropagation();
+          const [, historyId] = btn.dataset.restoreNote.split(":");
+          const item = (state.noteHistory[fileId] || []).find(x => String(x.history_id) === String(historyId));
+          if (!item) return;
+          const input = document.querySelector(`[data-note-input="${CSS.escape(fileId)}"]`);
+          if (input) input.value = item.note_text || "";
+          await saveCaseNote(fileId, item.note_text || "");
+        };
+      });
+    }
+
+    function toggleNoteHistory(fileId) {
+      const panel = document.querySelector(`[data-note-history-panel="${CSS.escape(fileId)}"]`);
+      if (!panel) return;
+      if (panel.classList.contains("open")) {
+        panel.classList.remove("open");
+        return;
+      }
+      loadNoteHistory(fileId).catch(err => {
+        panel.innerHTML = `<div class="note-history-empty">${escapeHtml(err.message)}</div>`;
+        panel.classList.add("open");
+      });
+    }
+
+    async function openCase(fileId) {
+      const data = await getJson(`/api/case/${fileId}`);
+      state.drawer = {
+        file: data.file,
+        chunks: data.chunks || [],
+        index: 0,
+        customTags: data.custom_tags || []
+      };
+      const drawerTags = state.drawer.customTags || [];
+      $("drawerTagBar").innerHTML = `${drawerTags.map(tag => `<span class="tag-chip" style="background:${escapeHtml(tag.color || "#dfeadf")}">${escapeHtml(tag.name)}<button class="chip-x" data-remove-tag="${fileId}:${tag.tag_id}" aria-label="移除标签">×</button></span>`).join("")}${drawerTags.length ? "" : '<span class="score-note">暂无自定义标签</span>'}<button class="tag-chip add" id="drawerAddTag">+ 标签</button>`;
+      $("drawerTagBar").querySelectorAll("[data-remove-tag]").forEach(btn => {
+        btn.onclick = async e => {
+          e.stopPropagation();
+          const [fid, tagId] = btn.dataset.removeTag.split(":");
+          await removeTagFromCase(fid, tagId);
+        };
+      });
+      const scoreBlock = ["SHIFT", "ROTATE", "CONTEXT"].map(model => {
+        const rows = data.scores.filter(x => x.model === model && x.score > 0).slice(0, 6);
+        return `<div class="score-box"><b>${model}</b>${rows.map(x => `<div class="score-line"><span>${label(model, x.dimension_id)}</span><span>${x.score}</span></div>`).join("") || "<div class='score-line'><span>未命中</span><span>0</span></div>"}</div>`;
+      }).join("");
+      $("drawerBody").innerHTML = `<div class="score-table"><div class="score-grid">${scoreBlock}</div><div class="score-note">点击“上一页 / 下一页”可翻看该文件的不同片段。</div><div><button class="action-btn primary big" id="drawerRevealFile">定位文件</button> <button class="action-btn big" id="drawerAddTagBody">打标签</button></div><div id="drawerPage"></div></div>`;
+      $("drawer").classList.add("open");
+      $("drawer").setAttribute("aria-hidden", "false");
+      $("drawerRevealFile").onclick = () => revealFile(fileId);
+      $("drawerAddTag").onclick = () => assignTagToCase(fileId);
+      $("drawerAddTagBody").onclick = () => assignTagToCase(fileId);
+      renderDrawerPage();
+    }
+
+    function movePage(delta) {
+      if (!state.drawer.file || !state.drawer.chunks.length) return;
+      const len = state.drawer.chunks.length;
+      state.drawer.index = (state.drawer.index + delta + len) % len;
+      renderDrawerPage();
+    }
+
+    async function init() {
+      const params = new URLSearchParams(window.location.search);
+      const initialQuery = params.get("q") || "";
+      const initialCase = params.get("case") || "";
+      if (initialQuery) $("query").value = initialQuery;
+      state.taxonomy = await getJson("/api/taxonomy");
+      buildLabels();
+      await loadStats();
+      await refreshTags();
+      await loadCases();
+      if (initialCase) {
+        await openCase(initialCase);
+      }
+    }
+
+    let timer = 0;
+    $("query").addEventListener("input", () => {
+      clearTimeout(timer);
+      timer = setTimeout(loadCases, 220);
+    });
+    $("limit").addEventListener("change", loadCases);
+    $("resetBtn").onclick = () => {
+      $("query").value = "";
+      state.filters = { shift: "", rotate: "", context: "" };
+      state.tagFilter = "";
+      loadCases();
+    };
+    $("newTagBtn").onclick = promptCreateTag;
+    document.querySelectorAll(".model-tab").forEach(btn => {
+      btn.onclick = () => setActiveModel(btn.dataset.model);
+    });
+    $("syncBtn").onclick = async () => {
+      $("syncState").textContent = "同步中";
+      await getJson("/api/sync");
+      await loadStats();
+      await loadCases();
+    };
+    $("closeDrawer").onclick = () => {
+      $("drawer").classList.remove("open");
+      $("drawer").setAttribute("aria-hidden", "true");
+    };
+    $("prevPage").onclick = () => movePage(-1);
+    $("nextPage").onclick = () => movePage(1);
+    document.addEventListener("keydown", e => {
+      if (!$("drawer").classList.contains("open")) return;
+      if (e.key === "ArrowLeft") movePage(-1);
+      if (e.key === "ArrowRight") movePage(1);
+      if (e.key === "Escape") $("closeDrawer").click();
+    });
+    window.addEventListener("resize", () => {
+      const flyout = $("dimensionFlyout");
+      if (flyout && flyout.classList.contains("open")) {
+        const active = document.querySelector(".chip:hover") || document.querySelector(".dim-info-btn:hover");
+        const host = active?.closest(".chip");
+        if (host) positionDimensionFlyout(host);
+      }
+    });
+    init().catch(err => { $("dbState").textContent = err.message; });
+  </script>
+</body>
+</html>

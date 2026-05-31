@@ -1,9 +1,0 @@
-{
-  "addon": "addon_to_ppt_reference",
-  "title": "专项分析转PPT参考",
-  "ppt_route": "guizang-ppt-skill-main",
-  "input_examples": [
-    "outputs/addon_smoke_new_excel_20260530/base_report_with_new_addons.xlsx",
-    "outputs/design_addon_smoke_20260530/kv_live"
-  ]
-}

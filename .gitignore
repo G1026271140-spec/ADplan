@@ -1,5 +1,12 @@
 node_modules/
 .codex/
+outputs/
+adplan-local-cases-mcp/index/
+adplan-local-cases-mcp/**/*.sqlite
+adplan-local-cases-mcp/**/*.sqlite-shm
+adplan-local-cases-mcp/**/*.sqlite-wal
+adplan-local-cases-mcp/**/__pycache__/
+adplan-local-cases-mcp/**/.pytest_cache/
 .DS_Store
 Thumbs.db
 *.log
